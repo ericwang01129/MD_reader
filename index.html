@@ -45,400 +45,485 @@
 
       <h2 class="collection-title">收錄文件</h2>
 
-      <section class="collection">
-        <h3 class="collection-name">惡囊之獸 繁體中文翻譯</h3>
-        <p class="collection-desc">非公式 <strong>新克蘇魯神話 TRPG（7 版）</strong>劇本《マーレボルジェの獣》（作：中尾ヤスヒロ／R'lyeh-TRPG 専門店）之繁中版。現代日本／4 人／導入各 3〜4 小時＋本篇 20〜24 小時／Lost 率高／祕匿 HO／有 PvP 可能／特殊戰鬥規則。探索者皆是隸屬碑文教會、於夜間獵殺異形「獸」的祓魔師——十年前，他們從名為格黑娜的地獄中被救出。</p>
-        <ul class="quick-links">
-          <li><a href="https://docs.google.com/document/d/1iTv6GnSyTW8YpbSZ6xEb4My7BVAzIEHJhkSzjTphx2M/edit" target="_blank" rel="noopener">公開資訊</a><span>情境資訊、探索者製作、特殊系統、各 HO 戰鬥技能、共通資訊、HO 公開資訊、公開 NPC · 可公開給 PL</span></li>
-          <li><a href="https://docs.google.com/document/d/1fOcvBO27VjGFTXbCp3SAxZkPnTyEKWmuEYIf7XsuL0E/edit" target="_blank" rel="noopener">HO1 祕匿資訊（馬拉科達）</a><span>僅給 HO1 的 PL</span></li>
-          <li><a href="https://docs.google.com/document/d/18azFU8S48vNQiv26NpJ8YeWmB0oUCMIf3zcYm5DevCg/edit" target="_blank" rel="noopener">HO2 祕匿資訊（卡尼亞佐）</a><span>僅給 HO2 的 PL</span></li>
-          <li><a href="https://docs.google.com/document/d/17N_KzseuxwN564fMpVQLy9dYTRfLv_RmJhLf1hdflys/edit" target="_blank" rel="noopener">HO3 祕匿資訊（盧比坎特）</a><span>僅給 HO3 的 PL</span></li>
-          <li><a href="https://docs.google.com/document/d/1pzOLRWIOZLDqs4G4MJKbIBmV_PwPq30SmBSfF7qbbuY/edit" target="_blank" rel="noopener">HO4 祕匿資訊（亞利基諾）</a><span>僅給 HO4 的 PL</span></li>
-          <li><a href="https://docs.google.com/document/d/1TI76n6P35TCNwRj-dFbhb6_SvxerW8g6ZG7nO7-QNMs/edit" target="_blank" rel="noopener">完整劇本（KP 向）</a><span>背景真相＋NPC＋四份祕匿導入＋本篇＋戰鬥＋結局 A〜F・含全劇透・僅 KP 使用</span></li>
-          <li><a href="https://docs.google.com/document/d/15DyoF85pZbPfSjTzWDbl0A8LX4nlGb9S8Ua4waCz6ls/edit" target="_blank" rel="noopener">譯名對照表</a><span>規則、技能、獸名、人物、組織中日對照・含劇透</span></li>
-        </ul>
-        <p class="collection-meta">譯文存放於 Google Drive，由 Drive 管理權限，需有權限的帳號才能開啟。本站僅收錄連結。</p>
+      <div class="collection-toolbar" role="search">
+        <input type="search" id="collectionSearch" class="collection-search" placeholder="搜尋劇本名稱、介紹、HO、文件…" aria-label="關鍵字搜尋" autocomplete="off">
+        <div class="collection-tags" role="group" aria-label="標籤篩選">
+          <button type="button" class="tag-chip is-active" data-tag="" aria-pressed="true">全部</button>
+          <button type="button" class="tag-chip" data-tag="coc-noho" aria-pressed="false">CoC・無 HO</button>
+          <button type="button" class="tag-chip" data-tag="coc-ho" aria-pressed="false">CoC・有 HO</button>
+          <button type="button" class="tag-chip" data-tag="dx3" aria-pressed="false">DX3</button>
+          <button type="button" class="tag-chip" data-tag="other" aria-pressed="false">其他系統</button>
+        </div>
+        <div class="collection-tools-end">
+          <span class="collection-count" id="collectionCount" aria-live="polite"></span>
+          <select id="collectionSort" class="collection-sort" aria-label="排序方式">
+            <option value="added">按上架順序（新→舊）</option>
+            <option value="stroke">按筆畫順序</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="collection-grid" id="collectionGrid">
+
+      <section class="collection" data-tags="coc-ho" data-added="2026-11-12" data-sort="惡囊之獸">
+        <h3 class="collection-name"><button type="button" class="collection-toggle" aria-expanded="false" aria-controls="cb-1">惡囊之獸 繁體中文翻譯</button></h3>
+        <div class="collection-body" id="cb-1" hidden>
+          <p class="collection-desc">非公式 <strong>新克蘇魯神話 TRPG（7 版）</strong>劇本《マーレボルジェの獣》（作：中尾ヤスヒロ／R'lyeh-TRPG 専門店）之繁中版。現代日本／4 人／導入各 3〜4 小時＋本篇 20〜24 小時／Lost 率高／祕匿 HO／有 PvP 可能／特殊戰鬥規則。探索者皆是隸屬碑文教會、於夜間獵殺異形「獸」的祓魔師——十年前，他們從名為格黑娜的地獄中被救出。</p>
+          <ul class="quick-links">
+            <li><a href="https://docs.google.com/document/d/1iTv6GnSyTW8YpbSZ6xEb4My7BVAzIEHJhkSzjTphx2M/edit" target="_blank" rel="noopener">公開資訊</a><span>情境資訊、探索者製作、特殊系統、各 HO 戰鬥技能、共通資訊、HO 公開資訊、公開 NPC · 可公開給 PL</span></li>
+            <li><a href="https://docs.google.com/document/d/1fOcvBO27VjGFTXbCp3SAxZkPnTyEKWmuEYIf7XsuL0E/edit" target="_blank" rel="noopener">HO1 祕匿資訊（馬拉科達）</a><span>僅給 HO1 的 PL</span></li>
+            <li><a href="https://docs.google.com/document/d/18azFU8S48vNQiv26NpJ8YeWmB0oUCMIf3zcYm5DevCg/edit" target="_blank" rel="noopener">HO2 祕匿資訊（卡尼亞佐）</a><span>僅給 HO2 的 PL</span></li>
+            <li><a href="https://docs.google.com/document/d/17N_KzseuxwN564fMpVQLy9dYTRfLv_RmJhLf1hdflys/edit" target="_blank" rel="noopener">HO3 祕匿資訊（盧比坎特）</a><span>僅給 HO3 的 PL</span></li>
+            <li><a href="https://docs.google.com/document/d/1pzOLRWIOZLDqs4G4MJKbIBmV_PwPq30SmBSfF7qbbuY/edit" target="_blank" rel="noopener">HO4 祕匿資訊（亞利基諾）</a><span>僅給 HO4 的 PL</span></li>
+            <li><a href="https://docs.google.com/document/d/1TI76n6P35TCNwRj-dFbhb6_SvxerW8g6ZG7nO7-QNMs/edit" target="_blank" rel="noopener">完整劇本（KP 向）</a><span>背景真相＋NPC＋四份祕匿導入＋本篇＋戰鬥＋結局 A〜F・含全劇透・僅 KP 使用</span></li>
+            <li><a href="https://docs.google.com/document/d/15DyoF85pZbPfSjTzWDbl0A8LX4nlGb9S8Ua4waCz6ls/edit" target="_blank" rel="noopener">譯名對照表</a><span>規則、技能、獸名、人物、組織中日對照・含劇透</span></li>
+          </ul>
+          <p class="collection-meta">譯文存放於 Google Drive，由 Drive 管理權限，需有權限的帳號才能開啟。本站僅收錄連結。</p>
+        </div>
       </section>
 
-      <section class="collection">
-        <h3 class="collection-name">Otherside Walker 繁體中文翻譯</h3>
-        <p class="collection-desc">非公式 <strong>克蘇魯神話 TRPG（6 版）</strong>劇本《アザーサイド・ウォーカー》（作：狐の小箱／とはち）之繁中版。現代日本／開放式都市／2〜4 人／文字團約 14〜16 小時。「正義觀」×「地下社會」×「懸疑」：探索者分為警察與犯罪者兩個陣營，可以合作，也可能演變成 PvP。</p>
-        <ul class="quick-links">
-          <li><a href="https://docs.google.com/document/d/1hSufbqpuFZqVGVTdF-vw2dm0K9VTS2FxhCQ-Tx06WRg/edit" target="_blank" rel="noopener">公開資訊</a><span>舞台、人數、推薦技能、劇本氛圍、注意事項 · 無雷 · 可公開給 PL</span></li>
-          <li><a href="https://docs.google.com/document/d/1Z3ZDw7_m4NQ10l2WrmOdlkrmxbM8_1ZS8FOcASjUyPw/edit" target="_blank" rel="noopener">完整劇本（KP 向）</a><span>背景真相＋NPC＋全場景＋戰鬥＋路線分歧＋結局・含全劇透・僅 KP 使用</span></li>
-          <li><a href="https://docs.google.com/document/d/1-HuI4wkIqxD3oqy-upxfD5Zf5QNPUe9zht-BHk58MFg/edit" target="_blank" rel="noopener">譯名對照表</a><span>規則、技能、人物、地點、神話中日對照・含劇透</span></li>
-        </ul>
-        <p class="collection-meta">譯文存放於 Google Drive，由 Drive 管理權限，需有權限的帳號才能開啟。本站僅收錄連結。</p>
+      <section class="collection" data-tags="coc-noho" data-added="2026-11-08" data-sort="Otherside Walker">
+        <h3 class="collection-name"><button type="button" class="collection-toggle" aria-expanded="false" aria-controls="cb-2">Otherside Walker 繁體中文翻譯</button></h3>
+        <div class="collection-body" id="cb-2" hidden>
+          <p class="collection-desc">非公式 <strong>克蘇魯神話 TRPG（6 版）</strong>劇本《アザーサイド・ウォーカー》（作：狐の小箱／とはち）之繁中版。現代日本／開放式都市／2〜4 人／文字團約 14〜16 小時。「正義觀」×「地下社會」×「懸疑」：探索者分為警察與犯罪者兩個陣營，可以合作，也可能演變成 PvP。</p>
+          <ul class="quick-links">
+            <li><a href="https://docs.google.com/document/d/1hSufbqpuFZqVGVTdF-vw2dm0K9VTS2FxhCQ-Tx06WRg/edit" target="_blank" rel="noopener">公開資訊</a><span>舞台、人數、推薦技能、劇本氛圍、注意事項 · 無雷 · 可公開給 PL</span></li>
+            <li><a href="https://docs.google.com/document/d/1Z3ZDw7_m4NQ10l2WrmOdlkrmxbM8_1ZS8FOcASjUyPw/edit" target="_blank" rel="noopener">完整劇本（KP 向）</a><span>背景真相＋NPC＋全場景＋戰鬥＋路線分歧＋結局・含全劇透・僅 KP 使用</span></li>
+            <li><a href="https://docs.google.com/document/d/1-HuI4wkIqxD3oqy-upxfD5Zf5QNPUe9zht-BHk58MFg/edit" target="_blank" rel="noopener">譯名對照表</a><span>規則、技能、人物、地點、神話中日對照・含劇透</span></li>
+          </ul>
+          <p class="collection-meta">譯文存放於 Google Drive，由 Drive 管理權限，需有權限的帳號才能開啟。本站僅收錄連結。</p>
+        </div>
       </section>
 
-      <section class="collection">
-        <h3 class="collection-name">於一樹之蔭下 繁體中文翻譯</h3>
-        <p class="collection-desc">非公式 <strong>克蘇魯神話 TRPG（6／7 版）</strong>劇本《ある一樹の影にて》（作：YOUR）之繁中版。現代封閉式・重 RP 一本道／2 人用（可調整為 1 對 1）／2〜3 小時／有失格可能。限「通過同一劇本、同一 HO 的探索者」：讓因劇本背景而身處不同世界線、難以相遇的兩人，能夠見面、交談，分享彼此相同的經歷。通過後兩人將獲得一段稍微特殊的關係。</p>
-        <ul class="quick-links">
-          <li><a href="#" data-file="一樹の影/MD/公開資訊.md">公開資訊</a><span>劇本概要、參加條件、簡介 · 無雷 · 可公開給 PL</span></li>
-          <li><a href="#" data-file="一樹の影/MD/一樹之影_zh-TW.md">完整劇本（KP 向）</a><span>背景真相＋NPC＋全場景＋戰鬥＋兩種結局・含全劇透・僅 KP 使用</span></li>
-          <li><a href="#" data-file="一樹の影/MD/一樹之影_譯名對照表.md">譯名對照表</a><span>典故、書名、人物、神話、技能中日對照（第三節起為劇透）</span></li>
-        </ul>
-        <p class="collection-meta">完整劇本與譯名對照表含全劇透，僅供 KP 閱覽（需密碼）。公開資訊無須密碼。原文不隨站散布。</p>
+      <section class="collection" data-tags="coc-noho" data-added="2026-11-01" data-sort="於一樹之蔭下">
+        <h3 class="collection-name"><button type="button" class="collection-toggle" aria-expanded="false" aria-controls="cb-3">於一樹之蔭下 繁體中文翻譯</button></h3>
+        <div class="collection-body" id="cb-3" hidden>
+          <p class="collection-desc">非公式 <strong>克蘇魯神話 TRPG（6／7 版）</strong>劇本《ある一樹の影にて》（作：YOUR）之繁中版。現代封閉式・重 RP 一本道／2 人用（可調整為 1 對 1）／2〜3 小時／有失格可能。限「通過同一劇本、同一 HO 的探索者」：讓因劇本背景而身處不同世界線、難以相遇的兩人，能夠見面、交談，分享彼此相同的經歷。通過後兩人將獲得一段稍微特殊的關係。</p>
+          <ul class="quick-links">
+            <li><a href="#" data-file="一樹の影/MD/公開資訊.md">公開資訊</a><span>劇本概要、參加條件、簡介 · 無雷 · 可公開給 PL</span></li>
+            <li><a href="#" data-file="一樹の影/MD/一樹之影_zh-TW.md">完整劇本（KP 向）</a><span>背景真相＋NPC＋全場景＋戰鬥＋兩種結局・含全劇透・僅 KP 使用</span></li>
+            <li><a href="#" data-file="一樹の影/MD/一樹之影_譯名對照表.md">譯名對照表</a><span>典故、書名、人物、神話、技能中日對照（第三節起為劇透）</span></li>
+          </ul>
+          <p class="collection-meta">完整劇本與譯名對照表含全劇透，僅供 KP 閱覽（需密碼）。公開資訊無須密碼。原文不隨站散布。</p>
+        </div>
       </section>
 
-      <section class="collection">
-        <h3 class="collection-name">DIGIN 繁體中文翻譯</h3>
-        <p class="collection-desc">非公式 <strong>克蘇魯神話 TRPG</strong> 短篇劇本《DIGIN》之繁中版。現代／1PL＋KPC／1 小時〜。「KPC 從早到晚都在做料理的劇本」：KPC 邀你「跟朋友借了一間餐廳，要不要來吃頓飯？」——但那裡似乎是間不可思議的餐廳。含血腥與帶官能色彩的描寫。</p>
-        <ul class="quick-links">
-          <li><a href="#" data-file="digin/MD/公開資訊.md">公開資訊</a><span>舞台、遊玩時間、人數、劇本簡介 · 無雷 · 可公開給 PL</span></li>
-          <li><a href="#" data-file="digin/MD/DIGIN_zh-TW.md">完整劇本（KP 向）</a><span>背景＋登場人物＋全場景＋交涉／戰鬥＋生還報酬・含全劇透・僅 KP 使用</span></li>
-          <li><a href="#" data-file="digin/MD/DIGIN_譯名對照表.md">譯名對照表</a><span>地點、人物、神話、技能中日對照（第三節起為劇透）</span></li>
-        </ul>
-        <p class="collection-meta">完整劇本與譯名對照表含全劇透，僅供 KP 閱覽（需密碼）。公開資訊無須密碼。原文不隨站散布。</p>
+      <section class="collection" data-tags="coc-noho" data-added="2026-10-31" data-sort="DIGIN">
+        <h3 class="collection-name"><button type="button" class="collection-toggle" aria-expanded="false" aria-controls="cb-4">DIGIN 繁體中文翻譯</button></h3>
+        <div class="collection-body" id="cb-4" hidden>
+          <p class="collection-desc">非公式 <strong>克蘇魯神話 TRPG</strong> 短篇劇本《DIGIN》之繁中版。現代／1PL＋KPC／1 小時〜。「KPC 從早到晚都在做料理的劇本」：KPC 邀你「跟朋友借了一間餐廳，要不要來吃頓飯？」——但那裡似乎是間不可思議的餐廳。含血腥與帶官能色彩的描寫。</p>
+          <ul class="quick-links">
+            <li><a href="#" data-file="digin/MD/公開資訊.md">公開資訊</a><span>舞台、遊玩時間、人數、劇本簡介 · 無雷 · 可公開給 PL</span></li>
+            <li><a href="#" data-file="digin/MD/DIGIN_zh-TW.md">完整劇本（KP 向）</a><span>背景＋登場人物＋全場景＋交涉／戰鬥＋生還報酬・含全劇透・僅 KP 使用</span></li>
+            <li><a href="#" data-file="digin/MD/DIGIN_譯名對照表.md">譯名對照表</a><span>地點、人物、神話、技能中日對照（第三節起為劇透）</span></li>
+          </ul>
+          <p class="collection-meta">完整劇本與譯名對照表含全劇透，僅供 KP 閱覽（需密碼）。公開資訊無須密碼。原文不隨站散布。</p>
+        </div>
       </section>
 
-      <section class="collection">
-        <h3 class="collection-name">Σ-AINT 繁體中文翻譯</h3>
-        <p class="collection-desc">非公式 <strong>克蘇魯神話 TRPG 6 版</strong>劇本《Σ-AINT（シグマ-エイント）》之繁中版。殺手×聖職者／2PL 祕匿 HO／限新建探索者／15〜24 小時／失格率中。現代歐洲架空小國「斯蒂瑪利亞」：你們是一對殺手，身披聖袍、在克雷帕聖堂祈禱、聆聽告解、引導信徒——某日，一名男子來到聖堂委託：「請殺死神。」副標「罪與愛，曾有著相同的名字。」含 R-15G、暴力、宗教描寫、身體損傷、PvP 可能等要素。</p>
-        <ul class="quick-links">
-          <li><a href="#" data-file="shiguei/MD/公開資訊.md">公開資訊</a><span>注意事項、概要、公開 HO、PL 事前情報、NPC、PC 作成、戰鬥與發狂規則 · 無雷 · 可公開給 PL</span></li>
-          <li><a href="#" data-file="shiguei/MD/Sigma-AINT_HO1_金_祕匿.md">HO1 金 祕匿</a><span>金∕AURUM · 限 HO1 玩家</span></li>
-          <li><a href="#" data-file="shiguei/MD/Sigma-AINT_HO2_銀_祕匿.md">HO2 銀 祕匿</a><span>銀∕ARGENTUM · 限 HO2 玩家</span></li>
-          <li><a href="#" data-file="shiguei/MD/Sigma-AINT_zh-TW.md">完整劇本（KP 向）</a><span>背景真相＋KP 向 NPC＋處理總整理＋DAY1〜7＋自由探索主資料＋六結局・含全劇透・僅 KP 使用</span></li>
-          <li><a href="#" data-file="shiguei/MD/Sigma-AINT_譯名對照表.md">譯名對照表</a><span>CoC 術語、技能、地名、NPC、組織、神話、結局中日對照（第 5〜9 節為 KP／劇透）</span></li>
-        </ul>
-        <p class="collection-meta">完整劇本與譯名對照表含全劇透，僅供 KP 閱覽（需密碼）。公開資訊與兩 HO 祕匿無須密碼，請依個人角色身分閱覽。原文 PDF 不隨站散布。</p>
+      <section class="collection" data-tags="coc-ho" data-added="2026-10-31" data-sort="Σ-AINT">
+        <h3 class="collection-name"><button type="button" class="collection-toggle" aria-expanded="false" aria-controls="cb-5">Σ-AINT 繁體中文翻譯</button></h3>
+        <div class="collection-body" id="cb-5" hidden>
+          <p class="collection-desc">非公式 <strong>克蘇魯神話 TRPG 6 版</strong>劇本《Σ-AINT（シグマ-エイント）》之繁中版。殺手×聖職者／2PL 祕匿 HO／限新建探索者／15〜24 小時／失格率中。現代歐洲架空小國「斯蒂瑪利亞」：你們是一對殺手，身披聖袍、在克雷帕聖堂祈禱、聆聽告解、引導信徒——某日，一名男子來到聖堂委託：「請殺死神。」副標「罪與愛，曾有著相同的名字。」含 R-15G、暴力、宗教描寫、身體損傷、PvP 可能等要素。</p>
+          <ul class="quick-links">
+            <li><a href="#" data-file="shiguei/MD/公開資訊.md">公開資訊</a><span>注意事項、概要、公開 HO、PL 事前情報、NPC、PC 作成、戰鬥與發狂規則 · 無雷 · 可公開給 PL</span></li>
+            <li><a href="#" data-file="shiguei/MD/Sigma-AINT_HO1_金_祕匿.md">HO1 金 祕匿</a><span>金∕AURUM · 限 HO1 玩家</span></li>
+            <li><a href="#" data-file="shiguei/MD/Sigma-AINT_HO2_銀_祕匿.md">HO2 銀 祕匿</a><span>銀∕ARGENTUM · 限 HO2 玩家</span></li>
+            <li><a href="#" data-file="shiguei/MD/Sigma-AINT_zh-TW.md">完整劇本（KP 向）</a><span>背景真相＋KP 向 NPC＋處理總整理＋DAY1〜7＋自由探索主資料＋六結局・含全劇透・僅 KP 使用</span></li>
+            <li><a href="#" data-file="shiguei/MD/Sigma-AINT_譯名對照表.md">譯名對照表</a><span>CoC 術語、技能、地名、NPC、組織、神話、結局中日對照（第 5〜9 節為 KP／劇透）</span></li>
+          </ul>
+          <p class="collection-meta">完整劇本與譯名對照表含全劇透，僅供 KP 閱覽（需密碼）。公開資訊與兩 HO 祕匿無須密碼，請依個人角色身分閱覽。原文 PDF 不隨站散布。</p>
+        </div>
       </section>
 
-      <section class="collection">
-        <h3 class="collection-name">向血月乾杯 繁體中文翻譯</h3>
-        <p class="collection-desc">非公式 <strong>克蘇魯神話 TRPG（6／7 版）</strong>劇本《ブラッドムーンに乾杯！》之繁中版。2PC 祕匿 HO 現代都市動作悲戀劇（另支援單人 A／B）：被迷糊房東陰錯陽差安排同住一間破公寓的兩名房客，起初犬猿相向，卻在血色滿月下的連續怪事中逐漸背靠背、並肩而戰。融合宇宙恐怖與哥德恐怖，重視以彼此特長互補、以羈絆與力量迎敵。含對他人加害、戰鬥、死亡等要素。</p>
-        <ul class="quick-links">
-          <li><a href="#" data-file="向血月乾杯/MD/公開資訊.md">公開資訊</a><span>注意事項、基調與目的、HO 共通說明、利用規約 · 無雷 · 可公開給 PL</span></li>
-          <li><a href="#" data-file="向血月乾杯/MD/向血月乾杯_HO1_祕匿.md">HO1 祕匿</a><span>HO1 事前資訊・過去・能力值 · 限 HO1 玩家</span></li>
-          <li><a href="#" data-file="向血月乾杯/MD/向血月乾杯_HO2_祕匿.md">HO2 祕匿</a><span>HO2 事前資訊・過去・特徵表・能力值 · 限 HO2 玩家</span></li>
-          <li><a href="#" data-file="向血月乾杯/MD/向血月乾杯_zh-TW.md">完整劇本（KP 向）</a><span>真相＋登場人物＋神話生物＋兩 HO 全祕匿＋全場景＋結局・含全劇透・僅 KP 使用</span></li>
-          <li><a href="#" data-file="向血月乾杯/MD/向血月乾杯_譯名對照表.md">譯名對照表</a><span>CoC 術語、技能、神話生物、NPC、結局中日對照（第 4〜9 節為 KP／劇透）</span></li>
-        </ul>
-        <p class="collection-meta">完整劇本與譯名對照表含全劇透，僅供 KP 閱覽（需密碼）。公開資訊與兩 HO 祕匿無須密碼，請依個人角色身分閱覽。原文文字檔不隨站散布。</p>
+      <section class="collection" data-tags="coc-ho" data-added="2026-10-02" data-sort="向血月乾杯">
+        <h3 class="collection-name"><button type="button" class="collection-toggle" aria-expanded="false" aria-controls="cb-6">向血月乾杯 繁體中文翻譯</button></h3>
+        <div class="collection-body" id="cb-6" hidden>
+          <p class="collection-desc">非公式 <strong>克蘇魯神話 TRPG（6／7 版）</strong>劇本《ブラッドムーンに乾杯！》之繁中版。2PC 祕匿 HO 現代都市動作悲戀劇（另支援單人 A／B）：被迷糊房東陰錯陽差安排同住一間破公寓的兩名房客，起初犬猿相向，卻在血色滿月下的連續怪事中逐漸背靠背、並肩而戰。融合宇宙恐怖與哥德恐怖，重視以彼此特長互補、以羈絆與力量迎敵。含對他人加害、戰鬥、死亡等要素。</p>
+          <ul class="quick-links">
+            <li><a href="#" data-file="向血月乾杯/MD/公開資訊.md">公開資訊</a><span>注意事項、基調與目的、HO 共通說明、利用規約 · 無雷 · 可公開給 PL</span></li>
+            <li><a href="#" data-file="向血月乾杯/MD/向血月乾杯_HO1_祕匿.md">HO1 祕匿</a><span>HO1 事前資訊・過去・能力值 · 限 HO1 玩家</span></li>
+            <li><a href="#" data-file="向血月乾杯/MD/向血月乾杯_HO2_祕匿.md">HO2 祕匿</a><span>HO2 事前資訊・過去・特徵表・能力值 · 限 HO2 玩家</span></li>
+            <li><a href="#" data-file="向血月乾杯/MD/向血月乾杯_zh-TW.md">完整劇本（KP 向）</a><span>真相＋登場人物＋神話生物＋兩 HO 全祕匿＋全場景＋結局・含全劇透・僅 KP 使用</span></li>
+            <li><a href="#" data-file="向血月乾杯/MD/向血月乾杯_譯名對照表.md">譯名對照表</a><span>CoC 術語、技能、神話生物、NPC、結局中日對照（第 4〜9 節為 KP／劇透）</span></li>
+          </ul>
+          <p class="collection-meta">完整劇本與譯名對照表含全劇透，僅供 KP 閱覽（需密碼）。公開資訊與兩 HO 祕匿無須密碼，請依個人角色身分閱覽。原文文字檔不隨站散布。</p>
+        </div>
       </section>
 
-      <section class="collection">
-        <h3 class="collection-name">魔法使的水葬 繁體中文翻譯</h3>
-        <p class="collection-desc">非公式 <strong>克蘇魯神話 TRPG 第六版（CoC 6e）</strong>劇本《魔法使いの水葬》（作：染井悉）之繁中版。1 對 1（タイマン）情感向劇本：你是「魔法使」的一番弟子，某夜師父卻說出「我快要死了，想在最後留下與你的回憶」——睜眼醒來，你已置身一座連「這一側」也注滿海水的海底水族館。以童話（人魚姬）與「戀情終結之時」為主題，導向 END-A〜E 五種結局。標題「スイソウ」為『水槽／水葬』雙關。含死亡、失格、生離死別等沉重要素。</p>
-        <ul class="quick-links">
-          <li><a href="#" data-file="魔法使いの水葬/MD/公開資訊.md">公開資訊</a><span>概要、劇情大綱、HO、PL 事前情報、備考 · 無雷 · 可公開給 PL</span></li>
-          <li><a href="#" data-file="魔法使いの水葬/MD/魔法使的水葬_zh-TW.md">完整劇本（KP 向）</a><span>背景真相＋KPC／伴侶設定＋全場景＋END-A〜E 五結局・含全劇透・僅 KP 使用</span></li>
-          <li><a href="#" data-file="魔法使いの水葬/MD/魔法使的水葬_譯名對照表.md">譯名對照表</a><span>CoC 6 版術語、技能、呪文、道具場景、人物與結局中日對照（第 6〜8 節為 KP／劇透）</span></li>
-        </ul>
-        <p class="collection-meta">完整劇本與譯名對照表含全劇透，僅供 KP 閱覽（需密碼）。公開資訊無須密碼，可提供給 PL。原文文字檔不隨站散布。</p>
+      <section class="collection" data-tags="coc-noho" data-added="2026-08-24" data-sort="魔法使的水葬">
+        <h3 class="collection-name"><button type="button" class="collection-toggle" aria-expanded="false" aria-controls="cb-7">魔法使的水葬 繁體中文翻譯</button></h3>
+        <div class="collection-body" id="cb-7" hidden>
+          <p class="collection-desc">非公式 <strong>克蘇魯神話 TRPG 第六版（CoC 6e）</strong>劇本《魔法使いの水葬》（作：染井悉）之繁中版。1 對 1（タイマン）情感向劇本：你是「魔法使」的一番弟子，某夜師父卻說出「我快要死了，想在最後留下與你的回憶」——睜眼醒來，你已置身一座連「這一側」也注滿海水的海底水族館。以童話（人魚姬）與「戀情終結之時」為主題，導向 END-A〜E 五種結局。標題「スイソウ」為『水槽／水葬』雙關。含死亡、失格、生離死別等沉重要素。</p>
+          <ul class="quick-links">
+            <li><a href="#" data-file="魔法使いの水葬/MD/公開資訊.md">公開資訊</a><span>概要、劇情大綱、HO、PL 事前情報、備考 · 無雷 · 可公開給 PL</span></li>
+            <li><a href="#" data-file="魔法使いの水葬/MD/魔法使的水葬_zh-TW.md">完整劇本（KP 向）</a><span>背景真相＋KPC／伴侶設定＋全場景＋END-A〜E 五結局・含全劇透・僅 KP 使用</span></li>
+            <li><a href="#" data-file="魔法使いの水葬/MD/魔法使的水葬_譯名對照表.md">譯名對照表</a><span>CoC 6 版術語、技能、呪文、道具場景、人物與結局中日對照（第 6〜8 節為 KP／劇透）</span></li>
+          </ul>
+          <p class="collection-meta">完整劇本與譯名對照表含全劇透，僅供 KP 閱覽（需密碼）。公開資訊無須密碼，可提供給 PL。原文文字檔不隨站散布。</p>
+        </div>
       </section>
 
-      <section class="collection">
-        <h3 class="collection-name">REDRIP 繁體中文翻譯</h3>
-        <p class="collection-desc">非公式 <strong>エモクロア TRPG（Emoklore）</strong>劇本《REDRIP（レッドリップ）》之繁中版（非 CoC，而是共鳴系統；借用官方設定集《旋律失諧 Melodic Discord》世界觀）。2PC 祕匿 HO 現代日本刑事悲劇：2025 年霞關警視廳，具特異體質的新人刑事（HO1 軌跡）與背負宿命的刑事（HO2 宿命）結成搭檔，捲入怪異與人類共存的巨大陰謀。前篇／後篇二幕、7～15 小時、PVP 可能、失格率極高。含車禍、死亡、人體實驗、記憶改竄等沉重要素。</p>
-        <ul class="quick-links">
-          <li><a href="#" data-file="redrip/MD/公開資訊.md">公開資訊</a><span>概要、導入、PL 事前情報、HO1／HO2 公開情報與必須技能 · 可公開給 PL</span></li>
-          <li><a href="#" data-file="redrip/MD/REDRIP_HO1_軌跡_祕匿.md">HO1 軌跡 祕匿</a><span>軌跡 · 限 HO1 玩家</span></li>
-          <li><a href="#" data-file="redrip/MD/REDRIP_HO2_宿命_祕匿.md">HO2 宿命 祕匿</a><span>宿命 · 限 HO2 玩家</span></li>
-          <li><a href="#" data-file="redrip/MD/REDRIP_zh-TW.md">完整劇本（KP 向）</a><span>背景真相＋NPC＋兩 HO 全秘匿＋本篇前後編＋結局・含全劇透・僅 KP 使用</span></li>
-          <li><a href="#" data-file="redrip/MD/REDRIP_譯名對照表.md">譯名對照表</a><span>Emoklore 系統術語、技能、NPC、組織惡魔專名事件、特殊處理路線中日對照（第 5〜6 節為 KP／劇透）</span></li>
-        </ul>
-        <p class="collection-meta">完整劇本與譯名對照表含全劇透，僅供 KP 閱覽（需密碼）。公開資訊與各 HO 祕匿無須密碼，請依個人角色身分閱覽。原文 PDF 不隨站散布。</p>
+      <section class="collection" data-tags="other" data-added="2026-08-18" data-sort="REDRIP">
+        <h3 class="collection-name"><button type="button" class="collection-toggle" aria-expanded="false" aria-controls="cb-8">REDRIP 繁體中文翻譯</button></h3>
+        <div class="collection-body" id="cb-8" hidden>
+          <p class="collection-desc">非公式 <strong>エモクロア TRPG（Emoklore）</strong>劇本《REDRIP（レッドリップ）》之繁中版（非 CoC，而是共鳴系統；借用官方設定集《旋律失諧 Melodic Discord》世界觀）。2PC 祕匿 HO 現代日本刑事悲劇：2025 年霞關警視廳，具特異體質的新人刑事（HO1 軌跡）與背負宿命的刑事（HO2 宿命）結成搭檔，捲入怪異與人類共存的巨大陰謀。前篇／後篇二幕、7～15 小時、PVP 可能、失格率極高。含車禍、死亡、人體實驗、記憶改竄等沉重要素。</p>
+          <ul class="quick-links">
+            <li><a href="#" data-file="redrip/MD/公開資訊.md">公開資訊</a><span>概要、導入、PL 事前情報、HO1／HO2 公開情報與必須技能 · 可公開給 PL</span></li>
+            <li><a href="#" data-file="redrip/MD/REDRIP_HO1_軌跡_祕匿.md">HO1 軌跡 祕匿</a><span>軌跡 · 限 HO1 玩家</span></li>
+            <li><a href="#" data-file="redrip/MD/REDRIP_HO2_宿命_祕匿.md">HO2 宿命 祕匿</a><span>宿命 · 限 HO2 玩家</span></li>
+            <li><a href="#" data-file="redrip/MD/REDRIP_zh-TW.md">完整劇本（KP 向）</a><span>背景真相＋NPC＋兩 HO 全秘匿＋本篇前後編＋結局・含全劇透・僅 KP 使用</span></li>
+            <li><a href="#" data-file="redrip/MD/REDRIP_譯名對照表.md">譯名對照表</a><span>Emoklore 系統術語、技能、NPC、組織惡魔專名事件、特殊處理路線中日對照（第 5〜6 節為 KP／劇透）</span></li>
+          </ul>
+          <p class="collection-meta">完整劇本與譯名對照表含全劇透，僅供 KP 閱覽（需密碼）。公開資訊與各 HO 祕匿無須密碼，請依個人角色身分閱覽。原文 PDF 不隨站散布。</p>
+        </div>
       </section>
 
-      <section class="collection">
-        <h3 class="collection-name">聖杯戰爭後日談 繁體中文翻譯</h3>
-        <p class="collection-desc">非公式 CoC 劇本集《聖杯戰爭後日談》之繁中版。克蘇魯神話 TRPG（現代日本）、濃厚 Fate／聖杯戰爭風味（Servant／寶具／令咒／技能等級 A–EX），為 CoC 劇本《Radiant Abyss》（まつげ屋）的「蛇足續篇」。共 4 份**彼此獨立的完整續篇劇本**，各對應一名通關 Radiant Abyss 的探索者：於前作事件「神隱事件」之後，被青年朱利歐‧帕特里奧特委託，與各自搭檔的 Servant 對抗一尊神話存在。HO1 Anonymity（冬・Caster・伊戈羅納克）／HO2 Skylight（夏・Rider・黃衣之王與教團）／HO3 Cendrillon（春・Assassin・吸血鬼）／HO4 Étoile（秋・Berserker／伊歐德・蒼色之神努特瑟‧卡姆布爾）。含死亡、失格、宇宙恐怖等要素。</p>
-        <ul class="quick-links">
-          <li><a href="#" data-file="聖杯戰爭後日談/MD/公開資訊.md">公開資訊</a><span>各 HO 的 PL 向概要與注意事項＋四 HO 對照＋共通框架 · 可公開給對應 PL（Radiant Abyss 通關前提）</span></li>
-          <li><a href="#" data-file="聖杯戰爭後日談/MD/聖杯戰爭後日談_HO1_Anonymity_zh-TW.md">HO1 Anonymity 完整劇本</a><span>冬・搭檔 Caster・主敵 伊戈羅納克（Y'golonac）· 含全劇透 · 僅 KP／該 HO 使用</span></li>
-          <li><a href="#" data-file="聖杯戰爭後日談/MD/聖杯戰爭後日談_HO2_Skylight_zh-TW.md">HO2 Skylight 完整劇本</a><span>夏・搭檔 Rider・主題 黃衣之王與黃袍教團 · 含全劇透 · 僅 KP／該 HO 使用</span></li>
-          <li><a href="#" data-file="聖杯戰爭後日談/MD/聖杯戰爭後日談_HO3_Cendrillon_zh-TW.md">HO3 Cendrillon 完整劇本</a><span>春・搭檔 Assassin・主題 吸血鬼（星之精）· 含全劇透 · 僅 KP／該 HO 使用</span></li>
-          <li><a href="#" data-file="聖杯戰爭後日談/MD/聖杯戰爭後日談_HO4_Etoile_zh-TW.md">HO4 Étoile 完整劇本</a><span>秋・搭檔 Berserker（伊歐德 Iod）・蒼色之神 努特瑟‧卡姆布爾 · 含全劇透 · 僅 KP／該 HO 使用</span></li>
-          <li><a href="#" data-file="聖杯戰爭後日談/MD/聖杯戰爭後日談_譯名對照表.md">譯名對照表</a><span>作品/HO 代號、Fate 系統術語、NPC、各 HO 搭檔 Servant 與主敵、神話組織、系統技能中日對照（第 4〜5 節為 KP／劇透）</span></li>
-        </ul>
-        <p class="collection-meta">4 份 HO 完整劇本與譯名對照表含全劇透，僅供 KP／該 HO 玩家閱覽（需密碼）。公開資訊無須密碼。以玩過《Radiant Abyss》為前提。原作於文中引用之「全体真相 PDF」未隨附、不在翻譯範圍。</p>
+      <section class="collection" data-tags="coc-ho" data-added="2026-08-10" data-sort="聖杯戰爭後日談">
+        <h3 class="collection-name"><button type="button" class="collection-toggle" aria-expanded="false" aria-controls="cb-9">聖杯戰爭後日談 繁體中文翻譯</button></h3>
+        <div class="collection-body" id="cb-9" hidden>
+          <p class="collection-desc">非公式 CoC 劇本集《聖杯戰爭後日談》之繁中版。克蘇魯神話 TRPG（現代日本）、濃厚 Fate／聖杯戰爭風味（Servant／寶具／令咒／技能等級 A–EX），為 CoC 劇本《Radiant Abyss》（まつげ屋）的「蛇足續篇」。共 4 份**彼此獨立的完整續篇劇本**，各對應一名通關 Radiant Abyss 的探索者：於前作事件「神隱事件」之後，被青年朱利歐‧帕特里奧特委託，與各自搭檔的 Servant 對抗一尊神話存在。HO1 Anonymity（冬・Caster・伊戈羅納克）／HO2 Skylight（夏・Rider・黃衣之王與教團）／HO3 Cendrillon（春・Assassin・吸血鬼）／HO4 Étoile（秋・Berserker／伊歐德・蒼色之神努特瑟‧卡姆布爾）。含死亡、失格、宇宙恐怖等要素。</p>
+          <ul class="quick-links">
+            <li><a href="#" data-file="聖杯戰爭後日談/MD/公開資訊.md">公開資訊</a><span>各 HO 的 PL 向概要與注意事項＋四 HO 對照＋共通框架 · 可公開給對應 PL（Radiant Abyss 通關前提）</span></li>
+            <li><a href="#" data-file="聖杯戰爭後日談/MD/聖杯戰爭後日談_HO1_Anonymity_zh-TW.md">HO1 Anonymity 完整劇本</a><span>冬・搭檔 Caster・主敵 伊戈羅納克（Y'golonac）· 含全劇透 · 僅 KP／該 HO 使用</span></li>
+            <li><a href="#" data-file="聖杯戰爭後日談/MD/聖杯戰爭後日談_HO2_Skylight_zh-TW.md">HO2 Skylight 完整劇本</a><span>夏・搭檔 Rider・主題 黃衣之王與黃袍教團 · 含全劇透 · 僅 KP／該 HO 使用</span></li>
+            <li><a href="#" data-file="聖杯戰爭後日談/MD/聖杯戰爭後日談_HO3_Cendrillon_zh-TW.md">HO3 Cendrillon 完整劇本</a><span>春・搭檔 Assassin・主題 吸血鬼（星之精）· 含全劇透 · 僅 KP／該 HO 使用</span></li>
+            <li><a href="#" data-file="聖杯戰爭後日談/MD/聖杯戰爭後日談_HO4_Etoile_zh-TW.md">HO4 Étoile 完整劇本</a><span>秋・搭檔 Berserker（伊歐德 Iod）・蒼色之神 努特瑟‧卡姆布爾 · 含全劇透 · 僅 KP／該 HO 使用</span></li>
+            <li><a href="#" data-file="聖杯戰爭後日談/MD/聖杯戰爭後日談_譯名對照表.md">譯名對照表</a><span>作品/HO 代號、Fate 系統術語、NPC、各 HO 搭檔 Servant 與主敵、神話組織、系統技能中日對照（第 4〜5 節為 KP／劇透）</span></li>
+          </ul>
+          <p class="collection-meta">4 份 HO 完整劇本與譯名對照表含全劇透，僅供 KP／該 HO 玩家閱覽（需密碼）。公開資訊無須密碼。以玩過《Radiant Abyss》為前提。原作於文中引用之「全体真相 PDF」未隨附、不在翻譯範圍。</p>
+        </div>
       </section>
 
-      <section class="collection">
-        <h3 class="collection-name">戀愛♡呼喚♡克蘇魯 繁體中文翻譯</h3>
-        <p class="collection-desc">非公式 CoC 劇本《らぶこーる♡おぶ♡くとぅるふ（Love Call of Cthulhu）》之繁中版。克蘇魯神話 TRPG（第 6 版・並用《怪物之槌》）單人（solo）乙女向劇本，副標「この恋、D100級──！？」。探索者車禍身亡後，魂魄被奈亞拉托提普丟進化為擬人化邪神學園的異世界「瘋狂之口」，須在一學年內從擬人化邪神身上蒐集「神氣（＝愛情）」才能返回原世界。攻略對象為克蘇魯／哈斯塔／克圖格亞／潘之大神／修格斯（＋隱藏線）。搞笑戀愛外皮下藏宇宙恐怖，幾乎必定發生 1D100 級 SAN 直葬，失格率中～高。DLC「Radiant Abyss」聯動追加 4 名 Servant（Caster／Berserker／Rider／Assassin，親友線）。二次創作（Arclight／KADOKAWA『クトゥルフ神話TRPG』）。</p>
-        <ul class="quick-links">
-          <li><a href="#" data-file="らぶこーる♡おぶ♡くとぅるふ/MD/公開資訊.md">公開資訊</a><span>概要、推薦探索者、讀法凡例、探索地圖（PL 開示）、攻略對象一覽、年度行事曆 · 可公開給 PL</span></li>
-          <li><a href="#" data-file="らぶこーる♡おぶ♡くとぅるふ/MD/戀愛呼喚克蘇魯_zh-TW.md">完整劇本（KP 向）</a><span>真相＋NPC 神格數值＋導入＋探索箇所＋全事件＋各攻略線（♥1–15 親愛/告白）＋隱藏攻略＋三結局＋Q&A/後記 · 含全劇透 · 僅 KP 使用</span></li>
-          <li><a href="#" data-file="らぶこーる♡おぶ♡くとぅるふ/MD/戀愛呼喚克蘇魯_DLC_zh-TW.md">DLC 完整劇本（KP 向）</a><span>Radiant Abyss 聯動：4 名 Servant 介紹＋追加規則＋各攻略線＋活動補充 · 含全劇透（含《Radiant Abyss》劇透）· 僅 KP 使用</span></li>
-          <li><a href="#" data-file="らぶこーる♡おぶ♡くとぅるふ/MD/戀愛呼喚克蘇魯_譯名對照表.md">譯名對照表</a><span>作品概念、攻略對象、其他 NPC、DLC Servant 真名、真相關鍵詞、場景、系統技能行事曆中日對照（第 4〜5 節為 KP／劇透）</span></li>
-        </ul>
-        <p class="collection-meta">完整劇本、DLC、譯名對照表含全劇透，僅供 KP 閱覽（需密碼）。公開資訊無須密碼。單人（solo）乙女向；含車禍、死亡、失格、宇宙恐怖等要素。</p>
+      <section class="collection" data-tags="coc-noho" data-added="2026-08-10" data-sort="戀愛呼喚克蘇魯">
+        <h3 class="collection-name"><button type="button" class="collection-toggle" aria-expanded="false" aria-controls="cb-10">戀愛♡呼喚♡克蘇魯 繁體中文翻譯</button></h3>
+        <div class="collection-body" id="cb-10" hidden>
+          <p class="collection-desc">非公式 CoC 劇本《らぶこーる♡おぶ♡くとぅるふ（Love Call of Cthulhu）》之繁中版。克蘇魯神話 TRPG（第 6 版・並用《怪物之槌》）單人（solo）乙女向劇本，副標「この恋、D100級──！？」。探索者車禍身亡後，魂魄被奈亞拉托提普丟進化為擬人化邪神學園的異世界「瘋狂之口」，須在一學年內從擬人化邪神身上蒐集「神氣（＝愛情）」才能返回原世界。攻略對象為克蘇魯／哈斯塔／克圖格亞／潘之大神／修格斯（＋隱藏線）。搞笑戀愛外皮下藏宇宙恐怖，幾乎必定發生 1D100 級 SAN 直葬，失格率中～高。DLC「Radiant Abyss」聯動追加 4 名 Servant（Caster／Berserker／Rider／Assassin，親友線）。二次創作（Arclight／KADOKAWA『クトゥルフ神話TRPG』）。</p>
+          <ul class="quick-links">
+            <li><a href="#" data-file="らぶこーる♡おぶ♡くとぅるふ/MD/公開資訊.md">公開資訊</a><span>概要、推薦探索者、讀法凡例、探索地圖（PL 開示）、攻略對象一覽、年度行事曆 · 可公開給 PL</span></li>
+            <li><a href="#" data-file="らぶこーる♡おぶ♡くとぅるふ/MD/戀愛呼喚克蘇魯_zh-TW.md">完整劇本（KP 向）</a><span>真相＋NPC 神格數值＋導入＋探索箇所＋全事件＋各攻略線（♥1–15 親愛/告白）＋隱藏攻略＋三結局＋Q&A/後記 · 含全劇透 · 僅 KP 使用</span></li>
+            <li><a href="#" data-file="らぶこーる♡おぶ♡くとぅるふ/MD/戀愛呼喚克蘇魯_DLC_zh-TW.md">DLC 完整劇本（KP 向）</a><span>Radiant Abyss 聯動：4 名 Servant 介紹＋追加規則＋各攻略線＋活動補充 · 含全劇透（含《Radiant Abyss》劇透）· 僅 KP 使用</span></li>
+            <li><a href="#" data-file="らぶこーる♡おぶ♡くとぅるふ/MD/戀愛呼喚克蘇魯_譯名對照表.md">譯名對照表</a><span>作品概念、攻略對象、其他 NPC、DLC Servant 真名、真相關鍵詞、場景、系統技能行事曆中日對照（第 4〜5 節為 KP／劇透）</span></li>
+          </ul>
+          <p class="collection-meta">完整劇本、DLC、譯名對照表含全劇透，僅供 KP 閱覽（需密碼）。公開資訊無須密碼。單人（solo）乙女向；含車禍、死亡、失格、宇宙恐怖等要素。</p>
+        </div>
       </section>
 
-      <section class="collection">
-        <h3 class="collection-name">GODARCA 繁體中文翻譯</h3>
-        <p class="collection-desc">非公式 CoC 戰鬥型長篇劇本《GODARCA》之繁中版。克蘇魯神話 TRPG（第 6 版・敵人引用《怪物之鎚 Malleus Monstrorum》）。22 名探索者各自對應一張塔羅大阿爾克那（HO0–HO21），在毀滅後的城塞國家倫敦，駕馭「原初阿爾克那」之力對抗克蘇魯、大袞與海德拉、佐斯-奧莫格、涅墨西斯等神話存在。屬高死亡率的「祭典型」戰鬥劇本，含四肢飛散、SAN 狂掉等血腥獵奇要素。</p>
-        <ul class="quick-links">
-          <li><a href="GODARCA/index.html" target="_blank" rel="noopener">完整劇本（KP 向）</a><span>原日文 frameset 排版站（左選單＋右本文）·含概要/背景/HO0–21/本篇 scenario/敵人/NPC/戰鬥規則全文 · 含全劇透 · 僅 KP 使用</span></li>
-          <li><a href="#" data-file="GODARCA/譯名對照表.md">譯名對照表</a><span>作品名、克蘇魯神話專名、22 張塔羅大阿爾克那、登場人物、系統用語中日對照</span></li>
-        </ul>
-        <p class="collection-meta">完整劇本維持原日文 frameset 形式（已由 Shift_JIS 轉 UTF-8、加入繁中易讀字體），含全劇透，僅供 KP 閱覽（需密碼）。圖片內燒入的日文未重繪。</p>
+      <section class="collection" data-tags="coc-ho" data-added="2026-06-26" data-sort="GODARCA">
+        <h3 class="collection-name"><button type="button" class="collection-toggle" aria-expanded="false" aria-controls="cb-11">GODARCA 繁體中文翻譯</button></h3>
+        <div class="collection-body" id="cb-11" hidden>
+          <p class="collection-desc">非公式 CoC 戰鬥型長篇劇本《GODARCA》之繁中版。克蘇魯神話 TRPG（第 6 版・敵人引用《怪物之鎚 Malleus Monstrorum》）。22 名探索者各自對應一張塔羅大阿爾克那（HO0–HO21），在毀滅後的城塞國家倫敦，駕馭「原初阿爾克那」之力對抗克蘇魯、大袞與海德拉、佐斯-奧莫格、涅墨西斯等神話存在。屬高死亡率的「祭典型」戰鬥劇本，含四肢飛散、SAN 狂掉等血腥獵奇要素。</p>
+          <ul class="quick-links">
+            <li><a href="GODARCA/index.html" target="_blank" rel="noopener">完整劇本（KP 向）</a><span>原日文 frameset 排版站（左選單＋右本文）·含概要/背景/HO0–21/本篇 scenario/敵人/NPC/戰鬥規則全文 · 含全劇透 · 僅 KP 使用</span></li>
+            <li><a href="#" data-file="GODARCA/譯名對照表.md">譯名對照表</a><span>作品名、克蘇魯神話專名、22 張塔羅大阿爾克那、登場人物、系統用語中日對照</span></li>
+          </ul>
+          <p class="collection-meta">完整劇本維持原日文 frameset 形式（已由 Shift_JIS 轉 UTF-8、加入繁中易讀字體），含全劇透，僅供 KP 閱覽（需密碼）。圖片內燒入的日文未重繪。</p>
+        </div>
       </section>
 
-      <section class="collection">
-        <h3 class="collection-name">罪犯之墓 繁體中文翻譯</h3>
-        <p class="collection-desc">非公式 CoC 長篇戰役劇本《罪犯之墓》（CRIMINAL'S GRAVE MARKER／クリミナルズ グレイブマーカー）之繁中版。克蘇魯神話 TRPG（第 6 版，並用《2010》《2015》）。PC 4 人固定（HO：King／Bishop／Knight／Pawn）；扮演與「咎人銀幣」締約的服刑犯罪者，空降遭異常風暴封鎖的明尼蘇達州冰河鎮，於廷達洛斯群與混血種「Werewolf」、蛹中魔王「姆西斯哈」的圍獵下求生，並在三條結局線間抉擇。現代美國、都市型、戰鬥多、失格率高；含暴力、死亡、缺損、藥物、精神疾病、世界滅亡等沉重要素。</p>
-        <ul class="quick-links">
-          <li><a href="#" data-file="criminals_grave_marker/criminals_grave_marker_PL事前公開資料.md">PL 事前公開資料</a><span>劇本概要、地雷要素、共通與各 HO 公開段、建卡指引 · 可公開給 PL</span></li>
-          <li><a href="#" data-file="criminals_grave_marker/criminals_grave_marker_完整劇本.md">完整劇本（KP 向）</a><span>概要＋HO（含裏HO）＋戰鬥與資源規則＋正文全場景＋三結局＋解說附錄（組織/時系列/NPC 數值/呪文與神話生物）・含全劇透・僅 KP 使用</span></li>
-          <li><a href="#" data-file="criminals_grave_marker/criminals_grave_marker_譯名對照表.md">譯名對照表</a><span>系統用語、技能、固有能力、NPC、組織、神話生物、結局與主題伏筆中日對照（第 9 節為 KP／劇透）</span></li>
-        </ul>
-        <p class="collection-meta">完整劇本與譯名對照表含全劇透，僅供 KP 閱覽（需密碼）。PL 事前公開資料無須密碼。由三份原始日文資料（本編／解說／戰鬥與資源）合併翻譯而成。原文 CRIMINAL'S GRAVE MARKER。</p>
+      <section class="collection" data-tags="coc-ho" data-added="2026-07-01" data-sort="罪犯之墓">
+        <h3 class="collection-name"><button type="button" class="collection-toggle" aria-expanded="false" aria-controls="cb-12">罪犯之墓 繁體中文翻譯</button></h3>
+        <div class="collection-body" id="cb-12" hidden>
+          <p class="collection-desc">非公式 CoC 長篇戰役劇本《罪犯之墓》（CRIMINAL'S GRAVE MARKER／クリミナルズ グレイブマーカー）之繁中版。克蘇魯神話 TRPG（第 6 版，並用《2010》《2015》）。PC 4 人固定（HO：King／Bishop／Knight／Pawn）；扮演與「咎人銀幣」締約的服刑犯罪者，空降遭異常風暴封鎖的明尼蘇達州冰河鎮，於廷達洛斯群與混血種「Werewolf」、蛹中魔王「姆西斯哈」的圍獵下求生，並在三條結局線間抉擇。現代美國、都市型、戰鬥多、失格率高；含暴力、死亡、缺損、藥物、精神疾病、世界滅亡等沉重要素。</p>
+          <ul class="quick-links">
+            <li><a href="#" data-file="criminals_grave_marker/criminals_grave_marker_PL事前公開資料.md">PL 事前公開資料</a><span>劇本概要、地雷要素、共通與各 HO 公開段、建卡指引 · 可公開給 PL</span></li>
+            <li><a href="#" data-file="criminals_grave_marker/criminals_grave_marker_完整劇本.md">完整劇本（KP 向）</a><span>概要＋HO（含裏HO）＋戰鬥與資源規則＋正文全場景＋三結局＋解說附錄（組織/時系列/NPC 數值/呪文與神話生物）・含全劇透・僅 KP 使用</span></li>
+            <li><a href="#" data-file="criminals_grave_marker/criminals_grave_marker_譯名對照表.md">譯名對照表</a><span>系統用語、技能、固有能力、NPC、組織、神話生物、結局與主題伏筆中日對照（第 9 節為 KP／劇透）</span></li>
+          </ul>
+          <p class="collection-meta">完整劇本與譯名對照表含全劇透，僅供 KP 閱覽（需密碼）。PL 事前公開資料無須密碼。由三份原始日文資料（本編／解說／戰鬥與資源）合併翻譯而成。原文 CRIMINAL'S GRAVE MARKER。</p>
+        </div>
       </section>
 
-      <section class="collection">
-        <h3 class="collection-name">必死的騎士之宿命 繁體中文翻譯</h3>
-        <p class="collection-desc">非公式 CoC 長篇戰役劇本《必死的騎士之宿命》（代稱 subekishi）之繁中版。克蘇魯神話 TRPG（第 6 版＋《克蘇魯 2015》）。PC 3 人固定（HO TALE／STORY／NARRATIVE）；自蒼星學園的學園祭被捲入守護地球的多方混戰，歷經書中世界、現代組織與兩千年後宇宙三條別線，最終於紅籠抉擇世界存亡。含暴力、死亡、監禁、世界滅亡等沉重要素。</p>
-        <ul class="quick-links">
-          <li><a href="#" data-file="subekishi/subekishi_PL事前公開資料.md">PL 事前公開資料</a><span>利用規約、事前公開資訊、公開設定、事前資料（HO）、建卡指定 · 可公開給 PL</span></li>
-          <li><a href="#" data-file="subekishi/subekishi_完整劇本.md">完整劇本（KP 向）</a><span>可能令人不適事項＋Chapter 1〜3＋兩結局線＋設定百科・含全劇透・僅 KP 使用</span></li>
-          <li><a href="#" data-file="subekishi/subekishi_NPC詳細資料.md">NPC 詳細資料（KP 向）</a><span>17 名具名 NPC（數值/性格/口吻/特徵表/設定）＋雜兵・怪物數值・含全劇透・僅 KP 使用</span></li>
-          <li><a href="#" data-file="subekishi/subekishi_譯名對照表.md">譯名對照表</a><span>系統用語、技能、世界觀專名、神話、NPC 中日對照（第 7 節為 KP／劇透）</span></li>
-        </ul>
-        <p class="collection-meta">完整劇本、NPC 詳細資料與譯名對照表含全劇透，僅供 KP 閱覽（需密碼）。PL 事前公開資料無須密碼。日文正式原名未明，暫以資料夾代稱 subekishi。</p>
+      <section class="collection" data-tags="coc-ho" data-added="2026-06-23" data-sort="必死的騎士之宿命">
+        <h3 class="collection-name"><button type="button" class="collection-toggle" aria-expanded="false" aria-controls="cb-13">必死的騎士之宿命 繁體中文翻譯</button></h3>
+        <div class="collection-body" id="cb-13" hidden>
+          <p class="collection-desc">非公式 CoC 長篇戰役劇本《必死的騎士之宿命》（代稱 subekishi）之繁中版。克蘇魯神話 TRPG（第 6 版＋《克蘇魯 2015》）。PC 3 人固定（HO TALE／STORY／NARRATIVE）；自蒼星學園的學園祭被捲入守護地球的多方混戰，歷經書中世界、現代組織與兩千年後宇宙三條別線，最終於紅籠抉擇世界存亡。含暴力、死亡、監禁、世界滅亡等沉重要素。</p>
+          <ul class="quick-links">
+            <li><a href="#" data-file="subekishi/subekishi_PL事前公開資料.md">PL 事前公開資料</a><span>利用規約、事前公開資訊、公開設定、事前資料（HO）、建卡指定 · 可公開給 PL</span></li>
+            <li><a href="#" data-file="subekishi/subekishi_完整劇本.md">完整劇本（KP 向）</a><span>可能令人不適事項＋Chapter 1〜3＋兩結局線＋設定百科・含全劇透・僅 KP 使用</span></li>
+            <li><a href="#" data-file="subekishi/subekishi_NPC詳細資料.md">NPC 詳細資料（KP 向）</a><span>17 名具名 NPC（數值/性格/口吻/特徵表/設定）＋雜兵・怪物數值・含全劇透・僅 KP 使用</span></li>
+            <li><a href="#" data-file="subekishi/subekishi_譯名對照表.md">譯名對照表</a><span>系統用語、技能、世界觀專名、神話、NPC 中日對照（第 7 節為 KP／劇透）</span></li>
+          </ul>
+          <p class="collection-meta">完整劇本、NPC 詳細資料與譯名對照表含全劇透，僅供 KP 閱覽（需密碼）。PL 事前公開資料無須密碼。日文正式原名未明，暫以資料夾代稱 subekishi。</p>
+        </div>
       </section>
 
-      <section class="collection">
-        <h3 class="collection-name">Sibyl-西比拉-（新版）繁體中文翻譯</h3>
-        <p class="collection-desc">克蘇魯神話 TRPG（第 6 版）秘匿 HO 劇本《Sibyl-シビュラ-（新版）》之繁中版。PL 4 人固定,扮演信仰不同神祇的狂信者神官,在神 NPC 陪同下探索異空間賽博龐克都市「髑髏龍街」。含不道德・R-18 要素。</p>
-        <ul class="quick-links">
-          <li><a href="Sibyl/Sibyl_zh-TW.html" target="_blank" rel="noopener">完整劇本（KP 向）</a><span>全劇本繁中全文・含全劇透(背景、HO、NPC、探索、結局、事件、神 NPC 台詞) · 獨立排版頁・左側目次</span></li>
-          <li><a href="Sibyl/Sibyl_PL共通情報.html" target="_blank" rel="noopener">PL 共通情報</a><span>劇本概要、獨特系統與特殊設定、公開 NPC(含 KP 註記) · 獨立排版頁</span></li>
-          <li><a href="Sibyl/Sibyl_HO1_莫爾迪基安.html" target="_blank" rel="noopener">HO1 秘匿</a><span>納骨堂之神・莫爾迪基安之神官 · 限 Case.1 玩家</span></li>
-          <li><a href="Sibyl/Sibyl_HO2_納格與耶布.html" target="_blank" rel="noopener">HO2 秘匿</a><span>褻瀆雙子・納格與耶布之神官 · 限 Case.2 玩家</span></li>
-          <li><a href="Sibyl/Sibyl_HO3_伊格.html" target="_blank" rel="noopener">HO3 秘匿</a><span>群蛇之父・伊格之神官 · 限 Case.3 玩家</span></li>
-          <li><a href="Sibyl/Sibyl_HO4_祖沙坎.html" target="_blank" rel="noopener">HO4 秘匿</a><span>暗黑沉默者・祖沙坎之神官／WSS 研究員 · 限 Case.4 玩家</span></li>
-          <li><a href="#" data-file="Sibyl/Sibyl_譯名對照表.md">譯名對照表</a><span>系統用語、技能、神祇、組織、NPC 中日對照(第 10 節為 KP／劇透)</span></li>
-        </ul>
-        <p class="collection-meta">本劇本維持 HTML 形式,各頁於新分頁開啟、排版一致。秘匿 HO 與 PL 共通情報之公開 NPC 含 R-18／劇透內容,請依角色身分閱覽。完整劇本(KP 向全文)已完成,含全劇透,僅供 KP 閱覽。</p>
+      <section class="collection" data-tags="coc-ho" data-added="2026-06-18" data-sort="Sibyl">
+        <h3 class="collection-name"><button type="button" class="collection-toggle" aria-expanded="false" aria-controls="cb-14">Sibyl-西比拉-（新版）繁體中文翻譯</button></h3>
+        <div class="collection-body" id="cb-14" hidden>
+          <p class="collection-desc">克蘇魯神話 TRPG（第 6 版）秘匿 HO 劇本《Sibyl-シビュラ-（新版）》之繁中版。PL 4 人固定,扮演信仰不同神祇的狂信者神官,在神 NPC 陪同下探索異空間賽博龐克都市「髑髏龍街」。含不道德・R-18 要素。</p>
+          <ul class="quick-links">
+            <li><a href="Sibyl/Sibyl_zh-TW.html" target="_blank" rel="noopener">完整劇本（KP 向）</a><span>全劇本繁中全文・含全劇透(背景、HO、NPC、探索、結局、事件、神 NPC 台詞) · 獨立排版頁・左側目次</span></li>
+            <li><a href="Sibyl/Sibyl_PL共通情報.html" target="_blank" rel="noopener">PL 共通情報</a><span>劇本概要、獨特系統與特殊設定、公開 NPC(含 KP 註記) · 獨立排版頁</span></li>
+            <li><a href="Sibyl/Sibyl_HO1_莫爾迪基安.html" target="_blank" rel="noopener">HO1 秘匿</a><span>納骨堂之神・莫爾迪基安之神官 · 限 Case.1 玩家</span></li>
+            <li><a href="Sibyl/Sibyl_HO2_納格與耶布.html" target="_blank" rel="noopener">HO2 秘匿</a><span>褻瀆雙子・納格與耶布之神官 · 限 Case.2 玩家</span></li>
+            <li><a href="Sibyl/Sibyl_HO3_伊格.html" target="_blank" rel="noopener">HO3 秘匿</a><span>群蛇之父・伊格之神官 · 限 Case.3 玩家</span></li>
+            <li><a href="Sibyl/Sibyl_HO4_祖沙坎.html" target="_blank" rel="noopener">HO4 秘匿</a><span>暗黑沉默者・祖沙坎之神官／WSS 研究員 · 限 Case.4 玩家</span></li>
+            <li><a href="#" data-file="Sibyl/Sibyl_譯名對照表.md">譯名對照表</a><span>系統用語、技能、神祇、組織、NPC 中日對照(第 10 節為 KP／劇透)</span></li>
+          </ul>
+          <p class="collection-meta">本劇本維持 HTML 形式,各頁於新分頁開啟、排版一致。秘匿 HO 與 PL 共通情報之公開 NPC 含 R-18／劇透內容,請依角色身分閱覽。完整劇本(KP 向全文)已完成,含全劇透,僅供 KP 閱覽。</p>
+        </div>
       </section>
 
-      <section class="collection">
-        <h3 class="collection-name">暴く深淵（揭露深淵）繁體中文翻譯</h3>
-        <p class="collection-desc">非公式 CoC 劇本《暴く深淵》之繁中版。タイマン（1 對 1）解剖恐怖劇本，探索者扮演解剖醫，須解剖疑似亡故的 KPC、揭露真相並與時間賽跑搶救。含遺體・內臟・解剖描寫。原作：大和（Yamato）／預告圖：おふで（Ofude）。</p>
-        <ul class="quick-links">
-          <li><a href="#" data-file="暴く深淵/暴く深淵_完整劇本.md">完整劇本（KP 向）</a><span>全場景、解剖流程、原始修格斯戰、結局・含全劇透・僅 KP 使用</span></li>
-          <li><a href="#" data-file="暴く深淵/暴く深淵_譯名對照表.md">譯名對照表</a><span>系統用語、技能、解剖・法醫・神話要素、解剖圖標籤中日對照</span></li>
-        </ul>
-        <p class="collection-meta">完整劇本含全劇透，僅供 KP 閱覽。含遺體、內臟、解剖等描寫。</p>
+      <section class="collection" data-tags="coc-noho" data-added="2026-06-20" data-sort="暴く深淵">
+        <h3 class="collection-name"><button type="button" class="collection-toggle" aria-expanded="false" aria-controls="cb-15">暴く深淵（揭露深淵）繁體中文翻譯</button></h3>
+        <div class="collection-body" id="cb-15" hidden>
+          <p class="collection-desc">非公式 CoC 劇本《暴く深淵》之繁中版。タイマン（1 對 1）解剖恐怖劇本，探索者扮演解剖醫，須解剖疑似亡故的 KPC、揭露真相並與時間賽跑搶救。含遺體・內臟・解剖描寫。原作：大和（Yamato）／預告圖：おふで（Ofude）。</p>
+          <ul class="quick-links">
+            <li><a href="#" data-file="暴く深淵/暴く深淵_完整劇本.md">完整劇本（KP 向）</a><span>全場景、解剖流程、原始修格斯戰、結局・含全劇透・僅 KP 使用</span></li>
+            <li><a href="#" data-file="暴く深淵/暴く深淵_譯名對照表.md">譯名對照表</a><span>系統用語、技能、解剖・法醫・神話要素、解剖圖標籤中日對照</span></li>
+          </ul>
+          <p class="collection-meta">完整劇本含全劇透，僅供 KP 閱覽。含遺體、內臟、解剖等描寫。</p>
+        </div>
       </section>
 
-      <section class="collection">
-        <h3 class="collection-name">Dollbis -朵莉絲- 繁體中文翻譯</h3>
-        <p class="collection-desc">非公式 CoC 劇本《Dollbis -ドーリス-》（人喰いシリーズ#4）之繁體中文版。克蘇魯神話 TRPG（第 6 版）祕匿 HO 戰役劇本，新建 4PL、限少女探索者，語音團約 35～40 小時。格林童話 × 永恆的少女：體內塞滿花朵的四名魔女在『樂園』的魔法學校中，被捲入與禁忌『第十三扇門』相關的事件。異世界、魔法、黑暗奇幻；LOST 率超極高、後遺症必定，含非人道、殘酷等沉重要素。</p>
-        <ul class="quick-links">
-          <li><a href="#" data-file="Dollbis/MD/公開資訊.md">公開資訊</a><span>公開概要、通過者用事前情報、各章大綱、公開 NPC · 可公開給 PL</span></li>
-          <li><a href="#" data-file="Dollbis/MD/HO1_秘匿_赤之少女.md">HO1 秘匿</a><span>赤之少女 · 限 HO1 玩家</span></li>
-          <li><a href="#" data-file="Dollbis/MD/HO2_秘匿_青之少女.md">HO2 秘匿</a><span>青之少女 · 限 HO2 玩家</span></li>
-          <li><a href="#" data-file="Dollbis/MD/HO3_秘匿_白之少女.md">HO3 秘匿</a><span>白之少女 · 限 HO3 玩家</span></li>
-          <li><a href="#" data-file="Dollbis/MD/HO4_秘匿_黑之少女.md">HO4 秘匿</a><span>黑之少女 · 限 HO4 玩家</span></li>
-          <li><a href="#" data-file="Dollbis/MD/Dollbis_KP背景_zh-TW.md">KP 用背景（KP 向）</a><span>背景、KP 指南、Q&amp;A、生物／NPC 數值・含全劇透・僅 KP 使用</span></li>
-          <li><a href="#" data-file="Dollbis/MD/Dollbis_夜探索_zh-TW.md">夜探索（KP 向）</a><span>夜間探索規則與各探索地點・含劇透・僅 KP 使用</span></li>
-          <li><a href="#" data-file="Dollbis/MD/Dollbis_本編_zh-TW.md">本編（KP 向）</a><span>全章本編與結局一覽合併・含全劇透・僅 KP 使用</span></li>
-          <li><a href="#" data-file="Dollbis/MD/Dollbis_譯名對照表.md">譯名對照表</a><span>系統、魔法、NPC、神話存在、地名中日對照（第 10 節為 KP／劇透）</span></li>
-        </ul>
-        <p class="collection-meta">KP 用背景、夜探索、本編與譯名對照表含劇透，僅供 KP 閱覽（需密碼）。公開資訊與各 HO 秘匿無須密碼，請依個人角色身分閱覽。</p>
+      <section class="collection" data-tags="coc-ho" data-added="2026-12-23" data-sort="Dollbis">
+        <h3 class="collection-name"><button type="button" class="collection-toggle" aria-expanded="false" aria-controls="cb-16">Dollbis -朵莉絲- 繁體中文翻譯</button></h3>
+        <div class="collection-body" id="cb-16" hidden>
+          <p class="collection-desc">非公式 CoC 劇本《Dollbis -ドーリス-》（人喰いシリーズ#4）之繁體中文版。克蘇魯神話 TRPG（第 6 版）祕匿 HO 戰役劇本，新建 4PL、限少女探索者，語音團約 35～40 小時。格林童話 × 永恆的少女：體內塞滿花朵的四名魔女在『樂園』的魔法學校中，被捲入與禁忌『第十三扇門』相關的事件。異世界、魔法、黑暗奇幻；LOST 率超極高、後遺症必定，含非人道、殘酷等沉重要素。</p>
+          <ul class="quick-links">
+            <li><a href="#" data-file="Dollbis/MD/公開資訊.md">公開資訊</a><span>公開概要、通過者用事前情報、各章大綱、公開 NPC · 可公開給 PL</span></li>
+            <li><a href="#" data-file="Dollbis/MD/HO1_秘匿_赤之少女.md">HO1 秘匿</a><span>赤之少女 · 限 HO1 玩家</span></li>
+            <li><a href="#" data-file="Dollbis/MD/HO2_秘匿_青之少女.md">HO2 秘匿</a><span>青之少女 · 限 HO2 玩家</span></li>
+            <li><a href="#" data-file="Dollbis/MD/HO3_秘匿_白之少女.md">HO3 秘匿</a><span>白之少女 · 限 HO3 玩家</span></li>
+            <li><a href="#" data-file="Dollbis/MD/HO4_秘匿_黑之少女.md">HO4 秘匿</a><span>黑之少女 · 限 HO4 玩家</span></li>
+            <li><a href="#" data-file="Dollbis/MD/Dollbis_KP背景_zh-TW.md">KP 用背景（KP 向）</a><span>背景、KP 指南、Q&amp;A、生物／NPC 數值・含全劇透・僅 KP 使用</span></li>
+            <li><a href="#" data-file="Dollbis/MD/Dollbis_夜探索_zh-TW.md">夜探索（KP 向）</a><span>夜間探索規則與各探索地點・含劇透・僅 KP 使用</span></li>
+            <li><a href="#" data-file="Dollbis/MD/Dollbis_本編_zh-TW.md">本編（KP 向）</a><span>全章本編與結局一覽合併・含全劇透・僅 KP 使用</span></li>
+            <li><a href="#" data-file="Dollbis/MD/Dollbis_譯名對照表.md">譯名對照表</a><span>系統、魔法、NPC、神話存在、地名中日對照（第 10 節為 KP／劇透）</span></li>
+          </ul>
+          <p class="collection-meta">KP 用背景、夜探索、本編與譯名對照表含劇透，僅供 KP 閱覽（需密碼）。公開資訊與各 HO 秘匿無須密碼，請依個人角色身分閱覽。</p>
+        </div>
       </section>
 
-      <section class="collection">
-        <h3 class="collection-name">魔法少女散於四季 繁體中文翻譯</h3>
-        <p class="collection-desc">非公式 CoC 劇本《魔法少女は四季に散る（しきちり）》之繁體中文版。克蘇魯神話 TRPG（第 6 版）祕匿 HO 劇本，PC 4 人固定、限新建探索者，約 24 小時。魔法少女 × 宇宙恐怖：四季是封印外神「烏波‧薩斯拉」的機構，魔法少女其實是推進封印的祭品，HO 為春／夏／秋／冬，使魔為四神（青龍／朱雀／白虎／玄武）。四名少女對抗自身「死亡巡季」的命運，走向與維持封印的天使「歐法尼姆」的最終決戰。含死亡、失格、闇落（季葬）等沉重要素。</p>
-        <ul class="quick-links">
-          <li><a href="#" data-file="魔法少女は四季に散る/MD/公開資訊.md">公開資訊</a><span>探索者作成、事前公開情報、公開 NPC · 可公開給 PL</span></li>
-          <li><a href="#" data-file="魔法少女は四季に散る/MD/HO1_秘匿_春.md">HO1 秘匿</a><span>春 · 限 HO1 玩家</span></li>
-          <li><a href="#" data-file="魔法少女は四季に散る/MD/HO2_秘匿_夏.md">HO2 秘匿</a><span>夏 · 限 HO2 玩家</span></li>
-          <li><a href="#" data-file="魔法少女は四季に散る/MD/HO3_秘匿_秋.md">HO3 秘匿</a><span>秋 · 限 HO3 玩家</span></li>
-          <li><a href="#" data-file="魔法少女は四季に散る/MD/HO4_秘匿_冬.md">HO4 秘匿</a><span>冬 · 限 HO4 玩家</span></li>
-          <li><a href="#" data-file="魔法少女は四季に散る/MD/魔法少女散於四季_zh-TW.md">完整劇本（KP 向）</a><span>三份合併：公開＋四 HO 祕匿＋KP 背景/真相/時系列/NPC 數值＋本編全文・含全劇透・僅 KP 使用</span></li>
-          <li><a href="#" data-file="魔法少女は四季に散る/MD/魔法少女散於四季_譯名對照表.md">譯名對照表</a><span>神話、四神、NPC、組織、系統技能中日對照（第 5〜7 節為 KP／劇透）</span></li>
-        </ul>
-        <p class="collection-meta">完整劇本與譯名對照表含全劇透，僅供 KP 閱覽（需密碼）。公開資訊與各 HO 秘匿無須密碼，請依個人角色身分閱覽。</p>
+      <section class="collection" data-tags="coc-ho" data-added="2026-08-02" data-sort="魔法少女散於四季">
+        <h3 class="collection-name"><button type="button" class="collection-toggle" aria-expanded="false" aria-controls="cb-17">魔法少女散於四季 繁體中文翻譯</button></h3>
+        <div class="collection-body" id="cb-17" hidden>
+          <p class="collection-desc">非公式 CoC 劇本《魔法少女は四季に散る（しきちり）》之繁體中文版。克蘇魯神話 TRPG（第 6 版）祕匿 HO 劇本，PC 4 人固定、限新建探索者，約 24 小時。魔法少女 × 宇宙恐怖：四季是封印外神「烏波‧薩斯拉」的機構，魔法少女其實是推進封印的祭品，HO 為春／夏／秋／冬，使魔為四神（青龍／朱雀／白虎／玄武）。四名少女對抗自身「死亡巡季」的命運，走向與維持封印的天使「歐法尼姆」的最終決戰。含死亡、失格、闇落（季葬）等沉重要素。</p>
+          <ul class="quick-links">
+            <li><a href="#" data-file="魔法少女は四季に散る/MD/公開資訊.md">公開資訊</a><span>探索者作成、事前公開情報、公開 NPC · 可公開給 PL</span></li>
+            <li><a href="#" data-file="魔法少女は四季に散る/MD/HO1_秘匿_春.md">HO1 秘匿</a><span>春 · 限 HO1 玩家</span></li>
+            <li><a href="#" data-file="魔法少女は四季に散る/MD/HO2_秘匿_夏.md">HO2 秘匿</a><span>夏 · 限 HO2 玩家</span></li>
+            <li><a href="#" data-file="魔法少女は四季に散る/MD/HO3_秘匿_秋.md">HO3 秘匿</a><span>秋 · 限 HO3 玩家</span></li>
+            <li><a href="#" data-file="魔法少女は四季に散る/MD/HO4_秘匿_冬.md">HO4 秘匿</a><span>冬 · 限 HO4 玩家</span></li>
+            <li><a href="#" data-file="魔法少女は四季に散る/MD/魔法少女散於四季_zh-TW.md">完整劇本（KP 向）</a><span>三份合併：公開＋四 HO 祕匿＋KP 背景/真相/時系列/NPC 數值＋本編全文・含全劇透・僅 KP 使用</span></li>
+            <li><a href="#" data-file="魔法少女は四季に散る/MD/魔法少女散於四季_譯名對照表.md">譯名對照表</a><span>神話、四神、NPC、組織、系統技能中日對照（第 5〜7 節為 KP／劇透）</span></li>
+          </ul>
+          <p class="collection-meta">完整劇本與譯名對照表含全劇透，僅供 KP 閱覽（需密碼）。公開資訊與各 HO 秘匿無須密碼，請依個人角色身分閱覽。</p>
+        </div>
       </section>
 
-      <section class="collection">
-        <h3 class="collection-name">地球黎明（Earthdawn）繁體中文翻譯</h3>
-        <p class="collection-desc">奇幻桌上角色扮演系統《Earthdawn（地球黎明）》繁體中文全書翻譯（英譯繁中，非 CoC 劇本，而是新系統規則書），對應第四版。收錄《Player's Guide 玩家手冊》（遊戲概念、賦名者種族、建立角色、修行流派、才能、技能、魔法運作與法術總覽、召喚、戰鬥、貨物與服務、傳奇成長、熱情、巴薩伊夫世界與範例角色）與《Gamemaster's Guide GM 指南》（遊戲主持、冒險與戰役、探索與旅行、遭遇、挑戰與障礙、絲線物品，以及生物／精靈／龍／恐懼獸圖鑑）。兩書共用同一份譯名對照表。術語採雙語（中譯附英文）。原著版權屬 FASA Games，僅供社團私用。</p>
-        <ul class="quick-links">
-          <li><a href="#" data-file="EarthDown/MD/地球黎明_zh-TW.md">玩家手冊（完整全文）</a><span>全書繁中全文・含法術總覽・需密碼</span></li>
-          <li><a href="#" data-file="EarthDown/MD/地球黎明_GM指南_zh-TW.md">GM 指南（完整全文）</a><span>全書繁中全文・含生物／精靈／龍／恐懼獸圖鑑與數據卡・需密碼</span></li>
-          <li><a href="#" data-file="EarthDown/MD/地球黎明_譯名對照表.md">譯名對照表（玩家手冊＋GM 指南 共用）</a><span>核心術語、六屬性、八種族、十五流派、十二熱情、世界觀專名＋GM 機制／地理歷史／生物分類 英↔繁中對照・需密碼</span></li>
-        </ul>
-        <p class="collection-meta">兩書完整全文與譯名對照表僅供社團私下研讀（需密碼）。原文 PDF 不隨站散布。</p>
+      <section class="collection" data-tags="other" data-added="2026-07-26" data-sort="地球黎明">
+        <h3 class="collection-name"><button type="button" class="collection-toggle" aria-expanded="false" aria-controls="cb-18">地球黎明（Earthdawn）繁體中文翻譯</button></h3>
+        <div class="collection-body" id="cb-18" hidden>
+          <p class="collection-desc">奇幻桌上角色扮演系統《Earthdawn（地球黎明）》繁體中文全書翻譯（英譯繁中，非 CoC 劇本，而是新系統規則書），對應第四版。收錄《Player's Guide 玩家手冊》（遊戲概念、賦名者種族、建立角色、修行流派、才能、技能、魔法運作與法術總覽、召喚、戰鬥、貨物與服務、傳奇成長、熱情、巴薩伊夫世界與範例角色）與《Gamemaster's Guide GM 指南》（遊戲主持、冒險與戰役、探索與旅行、遭遇、挑戰與障礙、絲線物品，以及生物／精靈／龍／恐懼獸圖鑑）。兩書共用同一份譯名對照表。術語採雙語（中譯附英文）。原著版權屬 FASA Games，僅供社團私用。</p>
+          <ul class="quick-links">
+            <li><a href="#" data-file="EarthDown/MD/地球黎明_zh-TW.md">玩家手冊（完整全文）</a><span>全書繁中全文・含法術總覽・需密碼</span></li>
+            <li><a href="#" data-file="EarthDown/MD/地球黎明_GM指南_zh-TW.md">GM 指南（完整全文）</a><span>全書繁中全文・含生物／精靈／龍／恐懼獸圖鑑與數據卡・需密碼</span></li>
+            <li><a href="#" data-file="EarthDown/MD/地球黎明_譯名對照表.md">譯名對照表（玩家手冊＋GM 指南 共用）</a><span>核心術語、六屬性、八種族、十五流派、十二熱情、世界觀專名＋GM 機制／地理歷史／生物分類 英↔繁中對照・需密碼</span></li>
+          </ul>
+          <p class="collection-meta">兩書完整全文與譯名對照表僅供社團私下研讀（需密碼）。原文 PDF 不隨站散布。</p>
+        </div>
       </section>
 
-      <section class="collection">
-        <h3 class="collection-name">神裔（Scion 第二版）繁體中文翻譯</h3>
-        <p class="collection-desc">現代神話桌上角色扮演系統《Scion 2nd Edition（神裔）》繁體中文全書翻譯（英譯繁中，Onyx Path Publishing，Storypath 系統）。玩家扮演諸神與凡人所生的神裔，從英雄一路走向半神與神。收錄四本核心書：《初源 Origin》（世界觀、Storypath 規則、角色創造、戰鬥、說書與敵對者）、《英雄 Hero》（眾神的神裔、十餘神系、特質、權能與神恩、神話式敘事、傳奇生物）、《半神 Demigod》（說書神化、神系、半神角色、追逐神性、冥界、敵對者）與《神 God》（說書神性、不朽者的遊戲、神系、超越神化、諸神的權能、上界、敵對者）。四書共用同一份譯名對照表，術語已統一。各書略過章前情境小說。原著版權屬 Onyx Path Publishing，僅供社團私用。</p>
-        <ul class="quick-links">
-          <li><a href="#" data-file="Scion_2e/Scion神裔_初源_zh-TW.md">初源 Origin（完整全文）</a><span>導論、世界、Storypath 系統、角色創造、戰鬥、主持人指引、敵對者、附錄・需密碼</span></li>
-          <li><a href="#" data-file="Scion_2e/Scion神裔_英雄_zh-TW.md">英雄 Hero（完整全文）</a><span>眾神的神裔、神系、角色創造、特質、力量、神話式敘事、傳奇生物・需密碼</span></li>
-          <li><a href="#" data-file="Scion_2e/Scion神裔_半神_zh-TW.md">半神 Demigod（完整全文）</a><span>說書神化、神系、半神角色、追逐神性、冥界、敵對者、世界守護者・需密碼</span></li>
-          <li><a href="#" data-file="Scion_2e/Scion神裔_神_zh-TW.md">神 God（完整全文）</a><span>說書神性、不朽者的遊戲、神系、超越神化、諸神的權能、上界、敵對者・需密碼</span></li>
-          <li><a href="#" data-file="Scion_2e/Scion_2e_譯名對照表.md">譯名對照表（四書共用）</a><span>統一原則、核心術語、統一譯名決議、全術語索引 英↔繁中對照・需密碼</span></li>
-          <li><a href="https://docs.google.com/document/d/1V6QYt5Rm2_3hAVZH1ZA5vmXAXy6Kgz9xMOKWMj3M0GQ/edit" target="_blank" rel="noopener">初源 Origin（Google 文件）</a><span>同上全文的 Google 文件版</span></li>
-          <li><a href="https://docs.google.com/document/d/16_NsSXhXmB-_d4rePsqTeQvYm80AnADshUWKf0lws-c/edit" target="_blank" rel="noopener">英雄 Hero（Google 文件）</a><span>同上全文的 Google 文件版</span></li>
-          <li><a href="https://docs.google.com/document/d/14uQfnXrSvUr_qPXJSLEtlidaKCeFzPHQJPX8cK7CzYY/edit" target="_blank" rel="noopener">半神 Demigod（Google 文件）</a><span>同上全文的 Google 文件版</span></li>
-          <li><a href="https://docs.google.com/document/d/10Y6pqoM0woxNm2qSwJR5wxWu2u3DJWq4nowgaGh-i9k/edit" target="_blank" rel="noopener">神 God（Google 文件）</a><span>同上全文的 Google 文件版</span></li>
-        </ul>
-        <p class="collection-meta">四書完整全文與譯名對照表僅供社團私下研讀（需密碼）。原文 PDF 不隨站散布。</p>
+      <section class="collection" data-tags="other" data-added="2026-12-07" data-sort="神裔">
+        <h3 class="collection-name"><button type="button" class="collection-toggle" aria-expanded="false" aria-controls="cb-19">神裔（Scion 第二版）繁體中文翻譯</button></h3>
+        <div class="collection-body" id="cb-19" hidden>
+          <p class="collection-desc">現代神話桌上角色扮演系統《Scion 2nd Edition（神裔）》繁體中文全書翻譯（英譯繁中，Onyx Path Publishing，Storypath 系統）。玩家扮演諸神與凡人所生的神裔，從英雄一路走向半神與神。收錄四本核心書：《初源 Origin》（世界觀、Storypath 規則、角色創造、戰鬥、說書與敵對者）、《英雄 Hero》（眾神的神裔、十餘神系、特質、權能與神恩、神話式敘事、傳奇生物）、《半神 Demigod》（說書神化、神系、半神角色、追逐神性、冥界、敵對者）與《神 God》（說書神性、不朽者的遊戲、神系、超越神化、諸神的權能、上界、敵對者）。四書共用同一份譯名對照表，術語已統一。各書略過章前情境小說。原著版權屬 Onyx Path Publishing，僅供社團私用。</p>
+          <ul class="quick-links">
+            <li><a href="#" data-file="Scion_2e/Scion神裔_初源_zh-TW.md">初源 Origin（完整全文）</a><span>導論、世界、Storypath 系統、角色創造、戰鬥、主持人指引、敵對者、附錄・需密碼</span></li>
+            <li><a href="#" data-file="Scion_2e/Scion神裔_英雄_zh-TW.md">英雄 Hero（完整全文）</a><span>眾神的神裔、神系、角色創造、特質、力量、神話式敘事、傳奇生物・需密碼</span></li>
+            <li><a href="#" data-file="Scion_2e/Scion神裔_半神_zh-TW.md">半神 Demigod（完整全文）</a><span>說書神化、神系、半神角色、追逐神性、冥界、敵對者、世界守護者・需密碼</span></li>
+            <li><a href="#" data-file="Scion_2e/Scion神裔_神_zh-TW.md">神 God（完整全文）</a><span>說書神性、不朽者的遊戲、神系、超越神化、諸神的權能、上界、敵對者・需密碼</span></li>
+            <li><a href="#" data-file="Scion_2e/Scion_2e_譯名對照表.md">譯名對照表（四書共用）</a><span>統一原則、核心術語、統一譯名決議、全術語索引 英↔繁中對照・需密碼</span></li>
+            <li><a href="https://docs.google.com/document/d/1V6QYt5Rm2_3hAVZH1ZA5vmXAXy6Kgz9xMOKWMj3M0GQ/edit" target="_blank" rel="noopener">初源 Origin（Google 文件）</a><span>同上全文的 Google 文件版</span></li>
+            <li><a href="https://docs.google.com/document/d/16_NsSXhXmB-_d4rePsqTeQvYm80AnADshUWKf0lws-c/edit" target="_blank" rel="noopener">英雄 Hero（Google 文件）</a><span>同上全文的 Google 文件版</span></li>
+            <li><a href="https://docs.google.com/document/d/14uQfnXrSvUr_qPXJSLEtlidaKCeFzPHQJPX8cK7CzYY/edit" target="_blank" rel="noopener">半神 Demigod（Google 文件）</a><span>同上全文的 Google 文件版</span></li>
+            <li><a href="https://docs.google.com/document/d/10Y6pqoM0woxNm2qSwJR5wxWu2u3DJWq4nowgaGh-i9k/edit" target="_blank" rel="noopener">神 God（Google 文件）</a><span>同上全文的 Google 文件版</span></li>
+          </ul>
+          <p class="collection-meta">四書完整全文與譯名對照表僅供社團私下研讀（需密碼）。原文 PDF 不隨站散布。</p>
+        </div>
       </section>
 
-      <section class="collection">
-        <h3 class="collection-name">百合之刃❀愛與慾的輪舞❀（Thirsty Sword Lesbians）SRD 繁體中文翻譯</h3>
-        <p class="collection-desc">酷兒浪漫冒險桌上角色扮演遊戲《Thirsty Sword Lesbians》官方開放規則文件 Sapphic Reference Document（莎孚參考文件，PbtA 系統）之非官方繁中版，英譯繁中。拿著劍、滿腹糾結的拉子們，在交鋒與調情之間對抗壓迫。收錄導論、核心規則、基本動作、建立角色、九本扮演書（野性者、天選者、奉獻者、惡名者、天然魔女、浪子、探求者、詭譎魔女、騙徒）、主持遊戲、十四個舞台與冒險、自訂規則、講述跨性別故事與詞彙表。以原站網頁備份直接替換為中文，保留原站版面。</p>
-        <ul class="quick-links">
-          <li><a href="TSL/site/index.html" target="_blank" rel="noopener">SRD 網站（繁中）</a><span>原站完整網頁、全 38 頁繁中化・公開</span></li>
-          <li><a href="#" data-file="TSL/TSL_譯名對照表.md">譯名對照表</a><span>核心機制、扮演書動作、GM 用語、舞台專名、酷兒詞彙 英↔繁中對照・公開</span></li>
-        </ul>
-        <p class="collection-meta">原作文字由 April Kit Walsh 設計、Evil Hat Productions, LLC 出版，依 CC BY SA 4.0 授權；本譯文同樣以 CC BY SA 4.0 釋出，無須密碼。美術不在授權範圍內，圖片直接連結自原站 poweredbylesbians.com。</p>
+      <section class="collection" data-tags="other" data-added="2026-12-07" data-sort="百合之刃">
+        <h3 class="collection-name"><button type="button" class="collection-toggle" aria-expanded="false" aria-controls="cb-20">百合之刃❀愛與慾的輪舞❀（Thirsty Sword Lesbians）SRD 繁體中文翻譯</button></h3>
+        <div class="collection-body" id="cb-20" hidden>
+          <p class="collection-desc">酷兒浪漫冒險桌上角色扮演遊戲《Thirsty Sword Lesbians》官方開放規則文件 Sapphic Reference Document（莎孚參考文件，PbtA 系統）之非官方繁中版，英譯繁中。拿著劍、滿腹糾結的拉子們，在交鋒與調情之間對抗壓迫。收錄導論、核心規則、基本動作、建立角色、九本扮演書（野性者、天選者、奉獻者、惡名者、天然魔女、浪子、探求者、詭譎魔女、騙徒）、主持遊戲、十四個舞台與冒險、自訂規則、講述跨性別故事與詞彙表。以原站網頁備份直接替換為中文，保留原站版面。</p>
+          <ul class="quick-links">
+            <li><a href="TSL/site/index.html" target="_blank" rel="noopener">SRD 網站（繁中）</a><span>原站完整網頁、全 38 頁繁中化・公開</span></li>
+            <li><a href="#" data-file="TSL/TSL_譯名對照表.md">譯名對照表</a><span>核心機制、扮演書動作、GM 用語、舞台專名、酷兒詞彙 英↔繁中對照・公開</span></li>
+          </ul>
+          <p class="collection-meta">原作文字由 April Kit Walsh 設計、Evil Hat Productions, LLC 出版，依 CC BY SA 4.0 授權；本譯文同樣以 CC BY SA 4.0 釋出，無須密碼。美術不在授權範圍內，圖片直接連結自原站 poweredbylesbians.com。</p>
+        </div>
       </section>
 
-      <section class="collection">
-        <h3 class="collection-name">花與槍與婚約 繁體中文翻譯</h3>
-        <p class="collection-desc">非公式 CoC 劇本《花と銃とマリアージュ》之繁體中文版。克蘇魯神話 TRPG（第 6 版）祕匿 HO 劇本，PC 2 人固定（可改 1 對 1）、限新建探索者，難易度 ★★☆☆☆、約 15 小時。舞台為地中海架空都市「花之都米爾威茲」：傑瑪家族的年輕幹部與弗洛利亞家族的絕美異形殺手「花咲」，在長年鬥爭中脫口而出「請和我結婚」，兩大黑幫遂以婚姻締結和平條約——「這場戀愛，附帶陷阱♡」。敵對黑幫 × 戀愛喜劇 × 異形×人間 Happy Wedding；含摔角式 PvP、暴力藥物與獵奇描寫等要素。</p>
-        <ul class="quick-links">
-          <li><a href="#" data-file="花と銃とマリアージュ本編/MD/公開資訊.md">公開資訊</a><span>概要、劇情大綱、規則調整、公開 HO、公開 NPC、用語 · 可公開給 PL</span></li>
-          <li><a href="#" data-file="花と銃とマリアージュ本編/MD/HO1_秘匿_ジェンマ幹部.md">HO1 秘匿</a><span>傑瑪家族的年輕幹部 · 限 HO1 玩家</span></li>
-          <li><a href="#" data-file="花と銃とマリアージュ本編/MD/HO2_秘匿_花咲き.md">HO2 秘匿</a><span>弗洛利亞的異形殺手「花咲」 · 限 HO2 玩家</span></li>
-          <li><a href="#" data-file="花と銃とマリアージュ本編/MD/花與槍與婚約_zh-TW.md">完整劇本（KP 向）</a><span>真相黑幕＋兩 HO 祕匿＋全場景＋トリフィド真相＋兩結局・含全劇透・僅 KP 使用</span></li>
-          <li><a href="#" data-file="花と銃とマリアージュ本編/MD/花與槍與婚約_譯名對照表.md">譯名對照表</a><span>NPC、組織、神話真相、HO2 能力道具、系統技能中日對照（第 5〜7 節為 KP／劇透）</span></li>
-        </ul>
-        <p class="collection-meta">完整劇本與譯名對照表含全劇透，僅供 KP 閱覽（需密碼）。公開資訊與各 HO 秘匿無須密碼，請依個人角色身分閱覽。</p>
+      <section class="collection" data-tags="coc-ho" data-added="2026-07-24" data-sort="花與槍與婚約">
+        <h3 class="collection-name"><button type="button" class="collection-toggle" aria-expanded="false" aria-controls="cb-21">花與槍與婚約 繁體中文翻譯</button></h3>
+        <div class="collection-body" id="cb-21" hidden>
+          <p class="collection-desc">非公式 CoC 劇本《花と銃とマリアージュ》之繁體中文版。克蘇魯神話 TRPG（第 6 版）祕匿 HO 劇本，PC 2 人固定（可改 1 對 1）、限新建探索者，難易度 ★★☆☆☆、約 15 小時。舞台為地中海架空都市「花之都米爾威茲」：傑瑪家族的年輕幹部與弗洛利亞家族的絕美異形殺手「花咲」，在長年鬥爭中脫口而出「請和我結婚」，兩大黑幫遂以婚姻締結和平條約——「這場戀愛，附帶陷阱♡」。敵對黑幫 × 戀愛喜劇 × 異形×人間 Happy Wedding；含摔角式 PvP、暴力藥物與獵奇描寫等要素。</p>
+          <ul class="quick-links">
+            <li><a href="#" data-file="花と銃とマリアージュ本編/MD/公開資訊.md">公開資訊</a><span>概要、劇情大綱、規則調整、公開 HO、公開 NPC、用語 · 可公開給 PL</span></li>
+            <li><a href="#" data-file="花と銃とマリアージュ本編/MD/HO1_秘匿_ジェンマ幹部.md">HO1 秘匿</a><span>傑瑪家族的年輕幹部 · 限 HO1 玩家</span></li>
+            <li><a href="#" data-file="花と銃とマリアージュ本編/MD/HO2_秘匿_花咲き.md">HO2 秘匿</a><span>弗洛利亞的異形殺手「花咲」 · 限 HO2 玩家</span></li>
+            <li><a href="#" data-file="花と銃とマリアージュ本編/MD/花與槍與婚約_zh-TW.md">完整劇本（KP 向）</a><span>真相黑幕＋兩 HO 祕匿＋全場景＋トリフィド真相＋兩結局・含全劇透・僅 KP 使用</span></li>
+            <li><a href="#" data-file="花と銃とマリアージュ本編/MD/花與槍與婚約_譯名對照表.md">譯名對照表</a><span>NPC、組織、神話真相、HO2 能力道具、系統技能中日對照（第 5〜7 節為 KP／劇透）</span></li>
+          </ul>
+          <p class="collection-meta">完整劇本與譯名對照表含全劇透，僅供 KP 閱覽（需密碼）。公開資訊與各 HO 秘匿無須密碼，請依個人角色身分閱覽。</p>
+        </div>
       </section>
 
-      <section class="collection">
-        <h3 class="collection-name">Acrossire 繁體中文翻譯</h3>
-        <p class="collection-desc">非公式 CoC 劇本《Acrossire ＿＿平行線が傾いた》之繁體中文版。克蘇魯神話 TRPG（第 6 版，並用《怪物之槌》）祕匿 HO 劇本，PC 4 人固定、限新建探索者，約 20 小時。題材為 Vtuber／虛擬空間／終末世界：睜開眼，已是化為廢墟的終末虛擬空間；眼前站著的，是身為 Avatar／中之人的另一個自己。含 PvP 可能、中途失格、原創 AF、呪文與神話生物之獨自改編、戰鬥偏多等要素。</p>
-        <ul class="quick-links">
-          <li><a href="#" data-file="Acrossire/MD/公開資訊.md">公開資訊</a><span>概要、含有要素、四章、公開 HO、共通 HO、製作規則、公開 NPC · 可公開給 PL</span></li>
-          <li><a href="#" data-file="Acrossire/MD/HO1_秘匿_理想と歌.md">HO1 秘匿</a><span>『理想と歌』 · 限 HO1 玩家</span></li>
-          <li><a href="#" data-file="Acrossire/MD/HO2_秘匿_虚無が唄.md">HO2 秘匿</a><span>『虚無が唄』 · 限 HO2 玩家</span></li>
-          <li><a href="#" data-file="Acrossire/MD/HO3_秘匿_希望に舞.md">HO3 秘匿</a><span>『希望に舞』 · 限 HO3 玩家</span></li>
-          <li><a href="#" data-file="Acrossire/MD/HO4_秘匿_絶望へ踊.md">HO4 秘匿</a><span>『絶望へ踊』 · 限 HO4 玩家</span></li>
-          <li><a href="#" data-file="Acrossire/MD/Acrossire_zh-TW.md">完整劇本（KP 向）</a><span>四 HO 祕匿＋全導入＋第 1〜4 章＋三結局＋KP 附錄（NPC 數值）・含全劇透・僅 KP 使用</span></li>
-          <li><a href="#" data-file="Acrossire/MD/Acrossire_譯名對照表.md">譯名對照表</a><span>HO 標題、Vtuber 術語、NPC、神話呪文 AF 中日對照（第 6〜8 節為 KP／劇透）</span></li>
-        </ul>
-        <p class="collection-meta">完整劇本與譯名對照表含全劇透，僅供 KP 閱覽（需密碼）。公開資訊與各 HO 秘匿無須密碼，請依個人角色身分閱覽。原文 SPLL:193991。</p>
+      <section class="collection" data-tags="coc-ho" data-added="2026-07-16" data-sort="Acrossire">
+        <h3 class="collection-name"><button type="button" class="collection-toggle" aria-expanded="false" aria-controls="cb-22">Acrossire 繁體中文翻譯</button></h3>
+        <div class="collection-body" id="cb-22" hidden>
+          <p class="collection-desc">非公式 CoC 劇本《Acrossire ＿＿平行線が傾いた》之繁體中文版。克蘇魯神話 TRPG（第 6 版，並用《怪物之槌》）祕匿 HO 劇本，PC 4 人固定、限新建探索者，約 20 小時。題材為 Vtuber／虛擬空間／終末世界：睜開眼，已是化為廢墟的終末虛擬空間；眼前站著的，是身為 Avatar／中之人的另一個自己。含 PvP 可能、中途失格、原創 AF、呪文與神話生物之獨自改編、戰鬥偏多等要素。</p>
+          <ul class="quick-links">
+            <li><a href="#" data-file="Acrossire/MD/公開資訊.md">公開資訊</a><span>概要、含有要素、四章、公開 HO、共通 HO、製作規則、公開 NPC · 可公開給 PL</span></li>
+            <li><a href="#" data-file="Acrossire/MD/HO1_秘匿_理想と歌.md">HO1 秘匿</a><span>『理想と歌』 · 限 HO1 玩家</span></li>
+            <li><a href="#" data-file="Acrossire/MD/HO2_秘匿_虚無が唄.md">HO2 秘匿</a><span>『虚無が唄』 · 限 HO2 玩家</span></li>
+            <li><a href="#" data-file="Acrossire/MD/HO3_秘匿_希望に舞.md">HO3 秘匿</a><span>『希望に舞』 · 限 HO3 玩家</span></li>
+            <li><a href="#" data-file="Acrossire/MD/HO4_秘匿_絶望へ踊.md">HO4 秘匿</a><span>『絶望へ踊』 · 限 HO4 玩家</span></li>
+            <li><a href="#" data-file="Acrossire/MD/Acrossire_zh-TW.md">完整劇本（KP 向）</a><span>四 HO 祕匿＋全導入＋第 1〜4 章＋三結局＋KP 附錄（NPC 數值）・含全劇透・僅 KP 使用</span></li>
+            <li><a href="#" data-file="Acrossire/MD/Acrossire_譯名對照表.md">譯名對照表</a><span>HO 標題、Vtuber 術語、NPC、神話呪文 AF 中日對照（第 6〜8 節為 KP／劇透）</span></li>
+          </ul>
+          <p class="collection-meta">完整劇本與譯名對照表含全劇透，僅供 KP 閱覽（需密碼）。公開資訊與各 HO 秘匿無須密碼，請依個人角色身分閱覽。原文 SPLL:193991。</p>
+        </div>
       </section>
 
-      <section class="collection">
-        <h3 class="collection-name">デカマホロ Decamahoro 繁體中文翻譯</h3>
-        <p class="collection-desc">非公式 CoC 劇本《デカマホロ》之繁體中文版。</p>
-        <ul class="quick-links">
-          <li><a href="#" data-file="decamahoro/MD/公開資訊.md">公開資訊總匯</a><span>劇本概要、世界觀、公開 HO、NPC 公開資訊</span></li>
-          <li><a href="#" data-file="decamahoro/MD/HO1_秘匿_刑警.md">HO1 秘匿</a><span>刑警 · 限 HO1 玩家</span></li>
-          <li><a href="#" data-file="decamahoro/MD/HO2_秘匿_Somnia.md">HO2 秘匿</a><span>Somnia（索姆尼亞） · 限 HO2 玩家</span></li>
-          <li><a href="#" data-file="decamahoro/MD/HO3_秘匿_技術員.md">HO3 秘匿</a><span>技術員 · 限 HO3 玩家</span></li>
-          <li><a href="#" data-file="decamahoro/MD/HO4_秘匿_Proto.md">HO4 秘匿</a><span>Proto · 限 HO4 玩家</span></li>
-          <li><a href="#" data-file="decamahoro/MD/decamahoro_zh-TW.md">完整劇本</a><span>含全劇透 · 僅 KP 使用</span></li>
-        </ul>
-        <p class="collection-meta">秘匿 HO 與完整劇本含劇透內容,請依個人角色身分閱覽。</p>
+      <section class="collection" data-tags="coc-ho" data-added="2026-05-02" data-sort="デカマホロ">
+        <h3 class="collection-name"><button type="button" class="collection-toggle" aria-expanded="false" aria-controls="cb-23">デカマホロ Decamahoro 繁體中文翻譯</button></h3>
+        <div class="collection-body" id="cb-23" hidden>
+          <p class="collection-desc">非公式 CoC 劇本《デカマホロ》之繁體中文版。</p>
+          <ul class="quick-links">
+            <li><a href="#" data-file="decamahoro/MD/公開資訊.md">公開資訊總匯</a><span>劇本概要、世界觀、公開 HO、NPC 公開資訊</span></li>
+            <li><a href="#" data-file="decamahoro/MD/HO1_秘匿_刑警.md">HO1 秘匿</a><span>刑警 · 限 HO1 玩家</span></li>
+            <li><a href="#" data-file="decamahoro/MD/HO2_秘匿_Somnia.md">HO2 秘匿</a><span>Somnia（索姆尼亞） · 限 HO2 玩家</span></li>
+            <li><a href="#" data-file="decamahoro/MD/HO3_秘匿_技術員.md">HO3 秘匿</a><span>技術員 · 限 HO3 玩家</span></li>
+            <li><a href="#" data-file="decamahoro/MD/HO4_秘匿_Proto.md">HO4 秘匿</a><span>Proto · 限 HO4 玩家</span></li>
+            <li><a href="#" data-file="decamahoro/MD/decamahoro_zh-TW.md">完整劇本</a><span>含全劇透 · 僅 KP 使用</span></li>
+          </ul>
+          <p class="collection-meta">秘匿 HO 與完整劇本含劇透內容,請依個人角色身分閱覽。</p>
+        </div>
       </section>
 
-      <section class="collection">
-        <h3 class="collection-name">To Change 繁體中文翻譯</h3>
-        <p class="collection-desc">以塔羅 22 張大阿爾克那為核心、無骰、PbtA 風的「蛻化」主題 TRPG 規則書（Ulysses · Ewen 著）之繁中版。</p>
-        <ul class="quick-links">
-          <li><a href="#" data-file="To_change/to_change_zh-TW.md">主規則書</a><span>核心規則、22 張角色卡、單人遊玩、表格、故事動作</span></li>
-          <li><a href="#" data-file="To_change/to_change_stories_zh-TW.md">故事集</a><span>11 個現成故事（拆分自主規則書）</span></li>
-          <li><a href="#" data-file="To_change/glossary_zh-TW.md">譯名表</a><span>專有名詞、登場角色、地點、動作之中英對照</span></li>
-        </ul>
-        <p class="collection-meta">代名詞（she/her、he/him、they/them、she/fae、any/all 等）依原書保留原文，未在中譯中替換。</p>
+      <section class="collection" data-tags="other" data-added="2026-05-08" data-sort="To Change">
+        <h3 class="collection-name"><button type="button" class="collection-toggle" aria-expanded="false" aria-controls="cb-24">To Change 繁體中文翻譯</button></h3>
+        <div class="collection-body" id="cb-24" hidden>
+          <p class="collection-desc">以塔羅 22 張大阿爾克那為核心、無骰、PbtA 風的「蛻化」主題 TRPG 規則書（Ulysses · Ewen 著）之繁中版。</p>
+          <ul class="quick-links">
+            <li><a href="#" data-file="To_change/to_change_zh-TW.md">主規則書</a><span>核心規則、22 張角色卡、單人遊玩、表格、故事動作</span></li>
+            <li><a href="#" data-file="To_change/to_change_stories_zh-TW.md">故事集</a><span>11 個現成故事（拆分自主規則書）</span></li>
+            <li><a href="#" data-file="To_change/glossary_zh-TW.md">譯名表</a><span>專有名詞、登場角色、地點、動作之中英對照</span></li>
+          </ul>
+          <p class="collection-meta">代名詞（she/her、he/him、they/them、she/fae、any/all 等）依原書保留原文，未在中譯中替換。</p>
+        </div>
       </section>
 
-      <section class="collection">
-        <h3 class="collection-name">VAMP（ヴァンプ）繁體中文翻譯</h3>
-        <p class="collection-desc">新克蘇魯神話 TRPG 對應劇本《VAMP》之繁中版（PL 向資料）。秘匿 HO 制、全五幕戰役。</p>
-        <ul class="quick-links">
-          <li><a href="#" data-file="vamp/01_VAMP_PL.md">PL 向公開資訊</a><span>劇本概要、HO 介紹、背景故事表、事前公開 NPC</span></li>
-          <li><a href="#" data-file="vamp/01_VAMP_PL_譯名對照表.md">譯名對照表</a><span>專有名詞、技能、NPC、HO 角色框中日對照</span></li>
-          <li><a href="#" data-file="vamp/02_VAMP_HO1_秘匿_處女.md">HO1 個別秘密</a><span>處女（卡薩布蘭卡） · 限 HO1 玩家</span></li>
-          <li><a href="#" data-file="vamp/02_VAMP_HO2_秘匿_花嫁.md">HO2 個別秘密</a><span>花嫁（玫瑰） · 限 HO2 玩家</span></li>
-          <li><a href="#" data-file="vamp/02_VAMP_HO3_秘匿_母.md">HO3 個別秘密</a><span>母（康乃馨） · 限 HO3 玩家</span></li>
-          <li><a href="#" data-file="vamp/02_VAMP_HO4_秘匿_姬.md">HO4 個別秘密</a><span>姬（牡丹） · 限 HO4 玩家</span></li>
-          <li><a href="#" data-file="vamp/02_VAMP_KP_完整劇本.md">KP 向完整劇本</a><span>KP 資訊、劇本背景、NPC、第零～五幕全文 · 含全劇透 · 僅 KP 使用</span></li>
-        </ul>
-        <p class="collection-meta">R18 / R18G 內容警告。秘匿 HO 與 KP 向完整劇本含（重度）劇透內容，請依個人角色身分閱覽。譯名對照表第 11 節為 KP／劇透專屬譯名。</p>
+      <section class="collection" data-tags="coc-ho" data-added="2026-05-19" data-sort="VAMP">
+        <h3 class="collection-name"><button type="button" class="collection-toggle" aria-expanded="false" aria-controls="cb-25">VAMP（ヴァンプ）繁體中文翻譯</button></h3>
+        <div class="collection-body" id="cb-25" hidden>
+          <p class="collection-desc">新克蘇魯神話 TRPG 對應劇本《VAMP》之繁中版（PL 向資料）。秘匿 HO 制、全五幕戰役。</p>
+          <ul class="quick-links">
+            <li><a href="#" data-file="vamp/01_VAMP_PL.md">PL 向公開資訊</a><span>劇本概要、HO 介紹、背景故事表、事前公開 NPC</span></li>
+            <li><a href="#" data-file="vamp/01_VAMP_PL_譯名對照表.md">譯名對照表</a><span>專有名詞、技能、NPC、HO 角色框中日對照</span></li>
+            <li><a href="#" data-file="vamp/02_VAMP_HO1_秘匿_處女.md">HO1 個別秘密</a><span>處女（卡薩布蘭卡） · 限 HO1 玩家</span></li>
+            <li><a href="#" data-file="vamp/02_VAMP_HO2_秘匿_花嫁.md">HO2 個別秘密</a><span>花嫁（玫瑰） · 限 HO2 玩家</span></li>
+            <li><a href="#" data-file="vamp/02_VAMP_HO3_秘匿_母.md">HO3 個別秘密</a><span>母（康乃馨） · 限 HO3 玩家</span></li>
+            <li><a href="#" data-file="vamp/02_VAMP_HO4_秘匿_姬.md">HO4 個別秘密</a><span>姬（牡丹） · 限 HO4 玩家</span></li>
+            <li><a href="#" data-file="vamp/02_VAMP_KP_完整劇本.md">KP 向完整劇本</a><span>KP 資訊、劇本背景、NPC、第零～五幕全文 · 含全劇透 · 僅 KP 使用</span></li>
+          </ul>
+          <p class="collection-meta">R18 / R18G 內容警告。秘匿 HO 與 KP 向完整劇本含（重度）劇透內容，請依個人角色身分閱覽。譯名對照表第 11 節為 KP／劇透專屬譯名。</p>
+        </div>
       </section>
 
-      <section class="collection">
-        <h3 class="collection-name">Double Cross 3rd —「Till tomorrow, mates!」繁中翻譯</h3>
-        <p class="collection-desc">Double Cross The 3rd Edition（DX3）劇本《Till tomorrow, mates!》之繁中版（GM 向）。UGN 兒童的畢業考試 buddy 劇本,PL 3 人・含 PC③ 秘匿 HO。</p>
-        <ul class="quick-links">
-          <li><a href="#" data-file="dx3/Till tomorrow, mates!/Till_tomorrow_mates_zh-TW.md">完整劇本（GM 向）</a><span>全場景、NPC 數據、高潮戰鬥、結局 · 含全劇透 · 僅 GM 使用</span></li>
-          <li><a href="#" data-file="dx3/Till tomorrow, mates!/DX3_譯名對照表.md">DX3 譯名對照表</a><span>系統用語、12 症狀、戰鬥術語、NPC・效果中日對照</span></li>
-        </ul>
-        <p class="collection-meta">完整劇本含全劇透,僅供 GM 閱覽。譯名依 DX3 資源站 doublecross3rd。</p>
+      <section class="collection" data-tags="dx3" data-added="2026-06-08" data-sort="Till tomorrow, mates!">
+        <h3 class="collection-name"><button type="button" class="collection-toggle" aria-expanded="false" aria-controls="cb-26">Double Cross 3rd —「Till tomorrow, mates!」繁中翻譯</button></h3>
+        <div class="collection-body" id="cb-26" hidden>
+          <p class="collection-desc">Double Cross The 3rd Edition（DX3）劇本《Till tomorrow, mates!》之繁中版（GM 向）。UGN 兒童的畢業考試 buddy 劇本,PL 3 人・含 PC③ 秘匿 HO。</p>
+          <ul class="quick-links">
+            <li><a href="#" data-file="dx3/Till tomorrow, mates!/Till_tomorrow_mates_zh-TW.md">完整劇本（GM 向）</a><span>全場景、NPC 數據、高潮戰鬥、結局 · 含全劇透 · 僅 GM 使用</span></li>
+            <li><a href="#" data-file="dx3/Till tomorrow, mates!/DX3_譯名對照表.md">DX3 譯名對照表</a><span>系統用語、12 症狀、戰鬥術語、NPC・效果中日對照</span></li>
+          </ul>
+          <p class="collection-meta">完整劇本含全劇透,僅供 GM 閱覽。譯名依 DX3 資源站 doublecross3rd。</p>
+        </div>
       </section>
 
-      <section class="collection">
-        <h3 class="collection-name">Double Cross 3rd —「匿された神託と天使の腑分け」繁中翻譯</h3>
-        <p class="collection-desc">Double Cross 3rd 劇本《匿された神託と天使の腑分け（被隱匿的神諭與天使的腑分）》之繁中版。PL 4 人,天使・無限代碼・天器主題。原作 Jorge／studio SISTER。</p>
-        <ul class="quick-links">
-          <li><a href="#" data-file="匿された神託と天使の腑分けv1.2/匿された神託と天使の腑分け_PL.md">PL 向事前公開資料</a><span>概要、規則設定、HO、事前公開天器</span></li>
-          <li><a href="#" data-file="匿された神託と天使の腑分けv1.2/匿された神託と天使の腑分け_完整劇本.md">完整劇本（GM 向）</a><span>全場景、NPC 數據、高潮戰鬥、結局 · 含全劇透 · 僅 GM 使用</span></li>
-          <li><a href="#" data-file="匿された神託と天使の腑分けv1.2/DX3_譯名對照表.md">DX3 譯名對照表</a><span>系統用語、12 症狀、NPC・天器・效果中日對照</span></li>
-        </ul>
-        <p class="collection-meta">完整劇本含全劇透,僅供 GM 閱覽。PL 向資料可先行公開給玩家。</p>
+      <section class="collection" data-tags="dx3" data-added="2026-06-08" data-sort="匿された神託と天使の腑分け">
+        <h3 class="collection-name"><button type="button" class="collection-toggle" aria-expanded="false" aria-controls="cb-27">Double Cross 3rd —「匿された神託と天使の腑分け」繁中翻譯</button></h3>
+        <div class="collection-body" id="cb-27" hidden>
+          <p class="collection-desc">Double Cross 3rd 劇本《匿された神託と天使の腑分け（被隱匿的神諭與天使的腑分）》之繁中版。PL 4 人,天使・無限代碼・天器主題。原作 Jorge／studio SISTER。</p>
+          <ul class="quick-links">
+            <li><a href="#" data-file="匿された神託と天使の腑分けv1.2/匿された神託と天使の腑分け_PL.md">PL 向事前公開資料</a><span>概要、規則設定、HO、事前公開天器</span></li>
+            <li><a href="#" data-file="匿された神託と天使の腑分けv1.2/匿された神託と天使の腑分け_完整劇本.md">完整劇本（GM 向）</a><span>全場景、NPC 數據、高潮戰鬥、結局 · 含全劇透 · 僅 GM 使用</span></li>
+            <li><a href="#" data-file="匿された神託と天使の腑分けv1.2/DX3_譯名對照表.md">DX3 譯名對照表</a><span>系統用語、12 症狀、NPC・天器・效果中日對照</span></li>
+          </ul>
+          <p class="collection-meta">完整劇本含全劇透,僅供 GM 閱覽。PL 向資料可先行公開給玩家。</p>
+        </div>
       </section>
 
-      <section class="collection">
-        <h3 class="collection-name">Double Cross 3rd —「Call of Étranger」繁中翻譯</h3>
-        <p class="collection-desc">Double Cross 3rd × 克蘇魯神話跨系統轉換劇本《Call of Étranger〜異邦人の喚び声〜》之繁中版。給 CoC 探索者入坑 DX3 的橋樑劇本,平行世界・異邦人主題。原作 Hinat。</p>
-        <ul class="quick-links">
-          <li><a href="#" data-file="dx3/call_of_stranger/Call_of_Etranger_PL.md">PL 向事前公開資料</a><span>劇本資料、HO、特殊規則</span></li>
-          <li><a href="#" data-file="dx3/call_of_stranger/Call_of_Etranger_zh-TW.md">完整劇本（GM 向）</a><span>全場景、NPC 數據、戰鬥、結局 · 含全劇透 · 僅 GM 使用</span></li>
-          <li><a href="#" data-file="dx3/call_of_stranger/DX3_譯名對照表.md">DX3 譯名對照表</a><span>DX3 系統＋克蘇魯神話＋本劇本專名中日對照</span></li>
-        </ul>
-        <p class="collection-meta">完整劇本含全劇透,僅供 GM 閱覽。PL 向資料可先行公開給玩家。</p>
+      <section class="collection" data-tags="dx3" data-added="2026-06-09" data-sort="Call of Étranger">
+        <h3 class="collection-name"><button type="button" class="collection-toggle" aria-expanded="false" aria-controls="cb-28">Double Cross 3rd —「Call of Étranger」繁中翻譯</button></h3>
+        <div class="collection-body" id="cb-28" hidden>
+          <p class="collection-desc">Double Cross 3rd × 克蘇魯神話跨系統轉換劇本《Call of Étranger〜異邦人の喚び声〜》之繁中版。給 CoC 探索者入坑 DX3 的橋樑劇本,平行世界・異邦人主題。原作 Hinat。</p>
+          <ul class="quick-links">
+            <li><a href="#" data-file="dx3/call_of_stranger/Call_of_Etranger_PL.md">PL 向事前公開資料</a><span>劇本資料、HO、特殊規則</span></li>
+            <li><a href="#" data-file="dx3/call_of_stranger/Call_of_Etranger_zh-TW.md">完整劇本（GM 向）</a><span>全場景、NPC 數據、戰鬥、結局 · 含全劇透 · 僅 GM 使用</span></li>
+            <li><a href="#" data-file="dx3/call_of_stranger/DX3_譯名對照表.md">DX3 譯名對照表</a><span>DX3 系統＋克蘇魯神話＋本劇本專名中日對照</span></li>
+          </ul>
+          <p class="collection-meta">完整劇本含全劇透,僅供 GM 閱覽。PL 向資料可先行公開給玩家。</p>
+        </div>
       </section>
 
-      <section class="collection">
-        <h3 class="collection-name">Double Cross 3rd —「黎明心声のアリアライト」繁中翻譯</h3>
-        <p class="collection-desc">Double Cross 3rd 劇本《黎明心声のアリアライト（黎明心聲的詠嘆之光）》之繁中版。PL 2 人,含 A／B／C 三路線。變節者擴散兵器「妮克絲」與少女艾露之歌的抉擇。原作 サークル彩霧雪／イズミユキ。</p>
-        <ul class="quick-links">
-          <li><a href="#" data-file="dx3/黎明心聲/黎明心声のアリアライト_PL.md">PL 向事前公開資料</a><span>劇本概要、HO、用語</span></li>
-          <li><a href="#" data-file="dx3/黎明心聲/黎明心声のアリアライト_完整劇本.md">完整劇本（GM 向）</a><span>全場景、A/B/C 三路線、NPC 數據、附錄 · 含全劇透 · 僅 GM 使用</span></li>
-          <li><a href="#" data-file="dx3/黎明心聲/DX3_譯名對照表.md">DX3 譯名對照表</a><span>系統用語、症狀、NPC・E 路易絲・效果中日對照</span></li>
-        </ul>
-        <p class="collection-meta">完整劇本含全劇透,僅供 GM 閱覽。PL 向資料可先行公開給玩家。</p>
+      <section class="collection" data-tags="dx3" data-added="2026-06-09" data-sort="黎明心声のアリアライト">
+        <h3 class="collection-name"><button type="button" class="collection-toggle" aria-expanded="false" aria-controls="cb-29">Double Cross 3rd —「黎明心声のアリアライト」繁中翻譯</button></h3>
+        <div class="collection-body" id="cb-29" hidden>
+          <p class="collection-desc">Double Cross 3rd 劇本《黎明心声のアリアライト（黎明心聲的詠嘆之光）》之繁中版。PL 2 人,含 A／B／C 三路線。變節者擴散兵器「妮克絲」與少女艾露之歌的抉擇。原作 サークル彩霧雪／イズミユキ。</p>
+          <ul class="quick-links">
+            <li><a href="#" data-file="dx3/黎明心聲/黎明心声のアリアライト_PL.md">PL 向事前公開資料</a><span>劇本概要、HO、用語</span></li>
+            <li><a href="#" data-file="dx3/黎明心聲/黎明心声のアリアライト_完整劇本.md">完整劇本（GM 向）</a><span>全場景、A/B/C 三路線、NPC 數據、附錄 · 含全劇透 · 僅 GM 使用</span></li>
+            <li><a href="#" data-file="dx3/黎明心聲/DX3_譯名對照表.md">DX3 譯名對照表</a><span>系統用語、症狀、NPC・E 路易絲・效果中日對照</span></li>
+          </ul>
+          <p class="collection-meta">完整劇本含全劇透,僅供 GM 閱覽。PL 向資料可先行公開給玩家。</p>
+        </div>
       </section>
 
-      <section class="collection">
-        <h3 class="collection-name">Double Cross 3rd —「忘却犯」繁中翻譯</h3>
-        <p class="collection-desc">Double Cross 3rd 劇本《忘却犯（メルトメモリー・クリミナル）》之繁中版。PL 2 人。追查自身罪行的失憶犯罪者×刑警與罪犯的搭檔×女主角已死。原作 Jorge／studio SISTER。</p>
-        <ul class="quick-links">
-          <li><a href="#" data-file="dx3/忘卻犯/忘却犯_PL.md">PL 向事前開示資料</a><span>概念、概要、HO、公開角色</span></li>
-          <li><a href="#" data-file="dx3/忘卻犯/忘却犯_完整劇本.md">完整劇本（GM 向）</a><span>全場景、NPC 數據、戰鬥、結局 · 含全劇透 · 僅 GM 使用</span></li>
-          <li><a href="#" data-file="dx3/忘卻犯/DX3_譯名對照表.md">DX3 譯名對照表</a><span>系統用語、症狀、NPC・組織・道具中日對照</span></li>
-        </ul>
-        <p class="collection-meta">完整劇本含全劇透,僅供 GM 閱覽。PL 向資料可先行公開給玩家。</p>
+      <section class="collection" data-tags="dx3" data-added="2026-06-09" data-sort="忘却犯">
+        <h3 class="collection-name"><button type="button" class="collection-toggle" aria-expanded="false" aria-controls="cb-30">Double Cross 3rd —「忘却犯」繁中翻譯</button></h3>
+        <div class="collection-body" id="cb-30" hidden>
+          <p class="collection-desc">Double Cross 3rd 劇本《忘却犯（メルトメモリー・クリミナル）》之繁中版。PL 2 人。追查自身罪行的失憶犯罪者×刑警與罪犯的搭檔×女主角已死。原作 Jorge／studio SISTER。</p>
+          <ul class="quick-links">
+            <li><a href="#" data-file="dx3/忘卻犯/忘却犯_PL.md">PL 向事前開示資料</a><span>概念、概要、HO、公開角色</span></li>
+            <li><a href="#" data-file="dx3/忘卻犯/忘却犯_完整劇本.md">完整劇本（GM 向）</a><span>全場景、NPC 數據、戰鬥、結局 · 含全劇透 · 僅 GM 使用</span></li>
+            <li><a href="#" data-file="dx3/忘卻犯/DX3_譯名對照表.md">DX3 譯名對照表</a><span>系統用語、症狀、NPC・組織・道具中日對照</span></li>
+          </ul>
+          <p class="collection-meta">完整劇本含全劇透,僅供 GM 閱覽。PL 向資料可先行公開給玩家。</p>
+        </div>
       </section>
 
-      <section class="collection">
-        <h3 class="collection-name">終北大陸希柏里爾 Hyperoean</h3>
-        <p class="collection-desc">克拉克·阿什頓·史密斯《終北大陸系列》二創 TRPG 劇本，已轉換為 D&amp;D 5e 系統。</p>
-        <ul class="quick-links">
-          <li><a href="#" data-file="hyperoean/編年史.md">主公開資訊</a><span>劇本概要、房規、章節時長、HO 一覽</span></li>
-          <li><a href="#" data-file="hyperoean/世界觀.md">世界觀</a><span>姆·圖蘭半島、王朝、宗教、階級、魔法</span></li>
-          <li><a href="#" data-file="hyperoean/HO介紹.md">HO 介紹（公開）</a><span>HO1-4 公開資訊、職業/種族/背景建議</span></li>
-          <li><a href="#" data-file="hyperoean/HO1盜賊.md">HO1 秘密</a><span>盜賊 · 限 HO1 玩家</span></li>
-          <li><a href="#" data-file="hyperoean/HO2女祭司.md">HO2 秘密</a><span>勒尼庫亞女祭司 · 限 HO2 玩家</span></li>
-          <li><a href="#" data-file="hyperoean/HO3法師.md">HO3 秘密</a><span>哈魯德的學徒 · 限 HO3 玩家</span></li>
-          <li><a href="#" data-file="hyperoean/HO4騎士.md">HO4 秘密</a><span>失憶的騎士 · 限 HO4 玩家</span></li>
-          <li><a href="#" data-file="hyperoean/完整劇本.md">完整劇本（第 1-8 話）</a><span>含全劇透 · 僅 KP 使用</span></li>
-        </ul>
-        <p class="collection-meta">HO 秘密與完整劇本含劇透內容,請依個人角色身分閱覽。</p>
+      <section class="collection" data-tags="other" data-added="2026-05-02" data-sort="終北大陸希柏里爾">
+        <h3 class="collection-name"><button type="button" class="collection-toggle" aria-expanded="false" aria-controls="cb-31">終北大陸希柏里爾 Hyperoean</button></h3>
+        <div class="collection-body" id="cb-31" hidden>
+          <p class="collection-desc">克拉克·阿什頓·史密斯《終北大陸系列》二創 TRPG 劇本，已轉換為 D&amp;D 5e 系統。</p>
+          <ul class="quick-links">
+            <li><a href="#" data-file="hyperoean/編年史.md">主公開資訊</a><span>劇本概要、房規、章節時長、HO 一覽</span></li>
+            <li><a href="#" data-file="hyperoean/世界觀.md">世界觀</a><span>姆·圖蘭半島、王朝、宗教、階級、魔法</span></li>
+            <li><a href="#" data-file="hyperoean/HO介紹.md">HO 介紹（公開）</a><span>HO1-4 公開資訊、職業/種族/背景建議</span></li>
+            <li><a href="#" data-file="hyperoean/HO1盜賊.md">HO1 秘密</a><span>盜賊 · 限 HO1 玩家</span></li>
+            <li><a href="#" data-file="hyperoean/HO2女祭司.md">HO2 秘密</a><span>勒尼庫亞女祭司 · 限 HO2 玩家</span></li>
+            <li><a href="#" data-file="hyperoean/HO3法師.md">HO3 秘密</a><span>哈魯德的學徒 · 限 HO3 玩家</span></li>
+            <li><a href="#" data-file="hyperoean/HO4騎士.md">HO4 秘密</a><span>失憶的騎士 · 限 HO4 玩家</span></li>
+            <li><a href="#" data-file="hyperoean/完整劇本.md">完整劇本（第 1-8 話）</a><span>含全劇透 · 僅 KP 使用</span></li>
+          </ul>
+          <p class="collection-meta">HO 秘密與完整劇本含劇透內容,請依個人角色身分閱覽。</p>
+        </div>
       </section>
+
+      </div>
+      <p class="collection-empty" id="collectionEmpty" hidden>沒有符合條件的文件。試試其他關鍵字，或切回「全部」標籤。</p>
 
       <h2 class="collection-title">如何新增文件</h2>
       <ol class="how-to">
         <li>把 Markdown 檔案與其資源(圖片等)放進任一子資料夾。</li>
-        <li>在 <code>index.html</code> 的「收錄文件」區段加入 <code>&lt;a data-file="路徑/到/檔案.md"&gt;</code>。</li>
+        <li>在 <code>index.html</code> 的「收錄文件」網格內新增 <code>&lt;section class="collection"&gt;</code>，標上 <code>data-tags</code>（coc-noho／coc-ho／dx3／other）、<code>data-added</code>（上架日期）與 <code>data-sort</code>（筆畫排序用名稱），並在其中加入 <code>&lt;a data-file="路徑/到/檔案.md"&gt;</code>。</li>
         <li>或直接以網址 hash 開啟:<code>index.html#路徑/到/檔案.md</code>。</li>
       </ol>
     </article>
@@ -467,5 +552,6 @@
 <script src="https://cdn.jsdelivr.net/npm/dompurify@3.0.9/dist/purify.min.js"></script>
 <script src="assets/auth.js"></script>
 <script src="assets/app.js"></script>
+<script src="assets/home.js"></script>
 </body>
 </html>
