@@ -1,6 +1,8 @@
 # 《Dollbis -朵莉絲-》HO3「白之少女」祕匿
 
 > 非公式 CoC 劇本《Dollbis -ドーリス-》繁體中文翻譯・HO3 祕匿事前資料。**僅限 HO3 玩家（與 KP）閱覽**，其他玩家請勿窺看。
+>
+> Google 文件版（含插圖）：[HO3 白之少女](https://docs.google.com/document/d/1QbnEMnHCGShFwUJ62y-oiGjerSseNXvSAN09545sFwE/edit)
 
 ## ✦HO3「白之少女」祕匿
 

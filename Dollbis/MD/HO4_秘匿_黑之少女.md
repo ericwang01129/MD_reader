@@ -1,6 +1,8 @@
 # 《Dollbis -朵莉絲-》HO4「黑之少女」祕匿
 
 > 非公式 CoC 劇本《Dollbis -ドーリス-》繁體中文翻譯・HO4 祕匿事前資料。**僅限 HO4 玩家（與 KP）閱覽**，其他玩家請勿窺看。
+>
+> Google 文件版（含插圖）：[HO4 黑之少女](https://docs.google.com/document/d/1b_t7cSEwkApa79z0chIy_jjWD7iHwtPsH3bXB0kxRCE/edit)
 
 ## ✦HO4「黑之少女」祕匿
 
