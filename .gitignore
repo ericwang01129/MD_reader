@@ -30,3 +30,7 @@ To_change/work/
 # TSL 本地化：英文原站備份與翻譯中間檔（僅留本機）
 TSL/_src/
 TSL/_work/
+
+# Dollbis：翻譯中間檔（切塊來源與分段譯稿）不入版控
+Dollbis/_src/
+Dollbis/_parts/

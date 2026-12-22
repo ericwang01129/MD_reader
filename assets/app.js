@@ -52,6 +52,9 @@
     '魔法使的水葬_zh-TW.md',
     'REDRIP_zh-TW.md',
     '魔法少女散於四季_zh-TW.md',
+    'Dollbis_KP背景_zh-TW.md',
+    'Dollbis_夜探索_zh-TW.md',
+    'Dollbis_本編_zh-TW.md',
     '地球黎明_zh-TW.md',
     '地球黎明_GM指南_zh-TW.md',
     '花與槍與婚約_zh-TW.md',
@@ -78,6 +81,7 @@
     '聖杯戰爭後日談_HO4_Etoile_zh-TW.md',
     // 譯名表（各系列）
     '魔法少女散於四季_譯名對照表.md',
+    'Dollbis_譯名對照表.md',
     '地球黎明_譯名對照表.md',
     '花與槍與婚約_譯名對照表.md',
     'Acrossire_譯名對照表.md',
