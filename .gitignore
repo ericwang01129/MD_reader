@@ -34,3 +34,13 @@ TSL/_work/
 # Dollbis：翻譯中間檔（切塊來源與分段譯稿）不入版控
 Dollbis/_src/
 Dollbis/_parts/
+
+# Obsidian 編輯器設定
+.obsidian/
+
+# Python 快取
+__pycache__/
+
+# 日文原文來源不入版控
+Dollbis/ref/
+mazyobara/ref/
